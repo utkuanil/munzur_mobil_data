@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import patch
 from datetime import date
-from scan_programs import norm, kind, period, relevance, parse_date, cards, soup, candidate, pick, allowed, scan_host, document_kind, restrict_program_scope
+from scan_programs import norm, kind, period, relevance, parse_date, cards, soup, candidate, pick, allowed, scan_host, document_kind, restrict_program_scope, select_documents, menu_like
 
 TODAY=date(2026,12,1)
 class TestPrograms(unittest.TestCase):
@@ -68,4 +68,31 @@ class TestPrograms(unittest.TestCase):
         c={'type':'midterm','status':'verified','url':'https://cdn.munzur.edu.tr/a.pdf','publicationDate':'2026-11-01'}
         d=dict(c,url='https://cdn.munzur.edu.tr/b.pdf',publicationDate='2026-11-07')
         self.assertEqual(pick([c,d],'midterm')[1],'ambiguous_multiple_documents')
+    def test_contact_not_discovered(self):
+        self.assertFalse(menu_like('Öğrenci İletişim /iletisim'))
+        self.assertTrue(menu_like('Bilgi / Belge'))
+    def test_scoped_myo(self):
+        row={'educationLevel':'Ön Lisans','department':'Tıbbi Hizmetler ve Teknikler'}
+        c={'status':'verified','type':'midterm','title':'Vize Sınav Programı','sourceUrl':'https://tmyotiht.munzur.edu.tr/duyurular/vize','url':'https://cdn.munzur.edu.tr/tmyotiht/media/tibbi-dok-guz-ara-sinav.docx'}
+        a=restrict_program_scope(c,row)
+        b=restrict_program_scope(dict(c,url='https://cdn.munzur.edu.tr/tmyotiht/media/ilk-ve-acil-yardim-guz-ara-sinav.docx'),row)
+        self.assertEqual(a['scopeLabel'],'Tıbbi Dokümantasyon ve Sekreterlik')
+        self.assertEqual(b['scopeLabel'],'İlk ve Acil Yardım')
+        self.assertEqual(select_documents([a,b],'midterm'),([a,b],'verified_multiple_documents'))
+        self.assertEqual(restrict_program_scope(dict(c,sourceUrl='https://other.munzur.edu.tr/'),row)['status'],'review')
+    def test_same_scope_revision_ambiguous(self):
+        a={'status':'verified','type':'midterm','scopeLabel':'Optisyenlik','url':'https://cdn.munzur.edu.tr/pmyotht/a.pdf'}
+        b=dict(a,url='https://cdn.munzur.edu.tr/pmyotht/b.pdf')
+        c=dict(a,scopeLabel='Tıbbi Dokümantasyon ve Sekreterlik',url='https://cdn.munzur.edu.tr/pmyotht/c.pdf')
+        self.assertEqual(select_documents([a,b,c],'midterm'),([c],'partial_scope_conflict'))
+        self.assertEqual(select_documents([a,dict(c,scopeLabel='')],'midterm'),([], 'ambiguous_multiple_documents'))
+    def test_grad_scope(self):
+        c={'status':'verified','title':'Tezli yüksek lisans vize programı','url':'https://cdn.munzur.edu.tr/sbkyabd/a.pdf'}
+        self.assertEqual(restrict_program_scope(c,{'educationLevel':'Lisansüstü','department':'SBKY (YL-DR)'})['scopeLabel'],'Tezli yüksek lisans')
+        self.assertEqual(restrict_program_scope(c,{'educationLevel':'Lisansüstü','department':'SBKY (DR)'})['status'],'review')
+        self.assertEqual(restrict_program_scope(c,{'educationLevel':'Lisans','department':'SBKY'})['status'],'review')
+        self.assertEqual(restrict_program_scope(dict(c,title='Tezli ve tezsiz yüksek lisans vize programı'),{'educationLevel':'Lisansüstü','department':'SBKY (YL)'})['status'],'review')
+    def test_out_of_scope_file(self):
+        c={'status':'verified','title':'Ara Sınav Programı','url':'https://cdn.munzur.edu.tr/cg/media/pedagojik-formasyon-ara-sinav-programi.pdf'}
+        self.assertEqual(restrict_program_scope(c,{'educationLevel':'Lisans','department':'Çocuk Gelişimi'})['status'],'review')
 if __name__=='__main__': unittest.main()

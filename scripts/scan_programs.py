@@ -88,7 +88,7 @@ def cards(doc,base):
 
 def menu_like(s):
     t=norm(s)
-    return any(x in t for x in ('bilgi belge','bilgiler','belgeler','dokuman','dosyalar','ogrenci','egitim','ogretim','ders program','sinav program','ders ve sinav','duyuru','akademik')) and not any(x in t for x in ('personel','akademik takvim','akademik kadro','aday ogrenci','ogrenci topluluk','ogrenci konseyi','haberler','etkinlikler','formasyon','yaz okulu'))
+    return any(x in t for x in ('bilgi belge','bilgiler','belgeler','dokuman','dosyalar','ogrenci','egitim','ogretim','ders program','sinav program','ders ve sinav','duyuru','akademik')) and not any(x in t for x in ('personel','akademik takvim','akademik kadro','aday ogrenci','ogrenci topluluk','ogrenci konseyi','haberler','etkinlikler','formasyon','yaz okulu','iletisim','contact','ulasim bilgileri'))
 
 class Fetch:
     def __init__(self):
@@ -151,23 +151,76 @@ def document_kind(title, label, url):
         return selected, 'possible_blank_form'
     return selected, ''
 
+# Scope aliases are intentionally narrow and keyed by official department host.
+# Derived from the V2 report, not from fuzzy matching across different units.
+SUBPROGRAMS = {
+    'tmyohukuk': {'Adalet': ['adalet']},
+    'tmyooli': {'Aşçılık': ['ascilik']},
+    'tmyobil': {'Bilgisayar Programcılığı': ['bilgisayar programciligi']},
+    'tmyosaglik': {'Evde Hasta Bakımı': ['evde hasta bakimi']},
+    'tmyogida': {'Gıda Teknolojisi': ['gida teknolojisi']},
+    'tmyoyonorg': {'İşletme Yönetimi': ['isletme yonetimi']},
+    'tmyokimya': {'Laboratuvar Teknolojisi': ['laboratuvar teknolojisi']},
+    'tmyofinans': {'Maliye': ['maliye']},
+    'tmyotasarim': {'Moda (belge adı)': ['vize moda']},
+    'tmyobhu': {'Organik Tarım': ['organik tarim', 'organik tarin']},
+    'tmyosh': {'Sosyal Hizmetler': ['sosyal hizmetler']},
+    'tmyotiht': {'Tıbbi Dokümantasyon ve Sekreterlik': ['tibbi dok', 'tibbi dokumantasyon'], 'İlk ve Acil Yardım': ['ilk ve acil yardim']},
+    'tmyoydk': {'Uygulamalı İngilizce (belge adı)': ['uygulamali ingilizce']},
+    'pmyooli': {'Turizm ve Otel İşletmeciliği': ['turizm ve otel isletmeciligi']},
+    'pmyofinans': {'Bankacılık (belge adı)': ['bankacilik']},
+    'pmyotht': {'Tıbbi Dokümantasyon ve Sekreterlik': ['tibbi dokumantasyon', 'tds'], 'Optisyenlik': ['optisyenlik']},
+}
+
+def phrase(text, token):
+    return bool(re.search(r'(?<![a-z0-9])'+re.escape(token)+r'(?![a-z0-9])', text))
+
 def restrict_program_scope(c, row):
-    # Registration cohorts, tracks and MYO subprograms cannot be resolved
-    # from the existing department-only profile. Keep as review candidates.
     if c['status'] != 'verified': return c
     text = norm(c['title']+' '+c['url'])
-    dept = norm(row['department'])
-    level = norm(row['educationLevel'])
-    reason = ''
+    dept = norm(row['department']); level = norm(row['educationLevel'])
+    def review(reason): return dict(c,status='review',reason=reason)
+    def scoped(label): return dict(c,scopeLabel=label)
+    if any(x in text for x in ('formasyon','yaz okulu','mezuniyet sinav','tek ders sinav','staj program')):
+        return review('out_of_scope_document')
+    cohort = any(x in text for x in ('kayitlanan','kayitlilar','kayitli ogrenci','girisli','yili sonrasi','yili oncesi','oncesi kayit','sonrasi kayit'))
+    if cohort: return review('cohort_or_track_needs_review')
+    grad = any(phrase(text,x) for x in ('yuksek lisans','lisansustu','doktora','tezli','tezsiz','anabilim dali'))
+    if level != 'lisansustu' and grad: return review('other_education_level')
     if level == 'on lisans':
-        reason = 'subprogram_scope_needs_review'
-    elif level == 'lisansustu' and re.search(r'\byl\s+dr\b',dept):
-        reason = 'graduate_track_needs_review'
-    elif any(x in text for x in ('kayitlanan','kayitlilar','kayitli ogrenci','girisli','yili sonrasi','yili oncesi','oncesi kayit','sonrasi kayit','tezsiz','tezli yuksek lisans')) and (
-        level != 'lisansustu' or 'tezsiz' in text or 'yl dr' in dept
-    ):
-        reason = 'cohort_or_track_needs_review'
-    return dict(c,status='review',reason=reason) if reason else c
+        host = (urlsplit(c.get('sourceUrl','')).hostname or '').split('.')[0]
+        labels = [label for label, aliases in SUBPROGRAMS.get(host,{}).items() if any(phrase(text,a) for a in aliases)]
+        if len(labels)==1 and '(belge adı)' not in labels[0]: return scoped(labels[0])
+        return review('subprogram_scope_needs_review')
+    if level == 'lisansustu':
+        yl,dr = phrase(dept,'yl'),phrase(dept,'dr')
+        phd=phrase(text,'doktora'); master=phrase(text,'yuksek lisans')
+        thesis=phrase(text,'tezli'); nonthesis=phrase(text,'tezsiz')
+        if (phd and (master or thesis or nonthesis)) or (thesis and nonthesis): return review('graduate_track_needs_review')
+        if (phd and yl and not dr) or ((master or thesis or nonthesis) and dr and not yl): return review('other_education_level')
+        if thesis: return scoped('Tezli yüksek lisans')
+        if nonthesis: return scoped('Tezsiz yüksek lisans')
+        if phd: return scoped('Doktora')
+        if master: return scoped('Yüksek lisans (tür belirtilmemiş)')
+        if yl and dr: return review('graduate_track_needs_review')
+    return c
+
+
+def select_documents(candidates,k):
+    """Distinct explicit scopes may coexist; multiple URLs in one scope are ambiguous."""
+    groups=defaultdict(dict)
+    for c in candidates:
+        if c['type']==k and c['status']=='verified':
+            group=groups[c.get('scopeLabel','')]
+            old=group.get(c['url'])
+            if old is None or c.get('publicationDate','')>old.get('publicationDate',''): group[c['url']]=c
+    if not groups: return [],'no_verified_candidate'
+    # Unknown/general scope cannot be safely combined with named tracks.
+    if '' in groups and len(groups)>1: return [],'ambiguous_multiple_documents'
+    accepted=[next(iter(g.values())) for g in groups.values() if len(g)==1]
+    if any(len(g)>1 for g in groups.values()):
+        return accepted,'partial_scope_conflict' if accepted else 'ambiguous_multiple_documents'
+    return accepted,'verified_candidate' if len(accepted)==1 else 'verified_multiple_documents'
 
 def scan_host(base,today,scope):
     f=Fetch(); results=[]; errors=[]; seen=set(); queue=[]; host=urlsplit(base).hostname
@@ -199,6 +252,7 @@ def scan_host(base,today,scope):
             if ext(link) in EXT:
                 k, type_issue=document_kind(title,label,link)
                 if not k: continue
+                if any(x in norm(label+' '+unquote(urlsplit(link).path)) for x in ('formasyon','yaz okulu','mezuniyet sinav','tek ders sinav','staj program')): continue
                 # Do not inherit schedule context from an unrelated file on a mixed page.
                 if not kind(label+' '+unquote(urlsplit(link).path)) and not parent_title and not kind(heading): continue
                 c=candidate(link,' '.join(filter(None,[title,label])),published,u,k,today,scope)
@@ -258,7 +312,7 @@ def offline(zip_path,today,out):
     print('OFFLINE title/date candidates only:',dict(counts)); return rows
 
 def main():
-    p=argparse.ArgumentParser(); p.add_argument('--snapshot'); p.add_argument('--today'); p.add_argument('--out',default='scan_output'); p.add_argument('--workers',type=int,default=3); p.add_argument('--only-host'); args=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument('--snapshot'); p.add_argument('--replay',help='Replay a prior scan_details.json without network; never eligible for PR'); p.add_argument('--today'); p.add_argument('--out',default='scan_output'); p.add_argument('--workers',type=int,default=3); p.add_argument('--only-host'); args=p.parse_args()
     today=date.fromisoformat(args.today) if args.today else datetime.now(ZoneInfo('Europe/Istanbul')).date(); yr,term=period(today)
     out=Path(args.out); out.mkdir(parents=True,exist_ok=True)
     if args.snapshot: offline(args.snapshot,today,out); return
@@ -273,7 +327,11 @@ def main():
     if args.only_host: roots={u:s for u,s in roots.items() if urlsplit(u).hostname==args.only_host}
     def run(entry):
         u,scope=entry; print('SCAN',u,scope,flush=True); return u,scan_host(u,today,scope)
-    with ThreadPoolExecutor(max_workers=max(1,min(args.workers,4))) as pool: scans=dict(pool.map(run,roots.items()))
+    if args.replay:
+        scans=read_json(args.replay)
+        if set(scans)!=set(roots): raise SystemExit('Replay roots do not match current mappings')
+    else:
+        with ThreadPoolExecutor(max_workers=max(1,min(args.workers,4))) as pool: scans=dict(pool.map(run,roots.items()))
     records=[]; report=[]; states=Counter()
     for row in old:
         src=bykey[key(row)]; u=src.get('departmentUrl'); result=scans.get(u); parent=scans.get(src.get('unitUrl'))
@@ -281,28 +339,37 @@ def main():
         dept_token=norm(re.sub(r'\([^)]*\)','',src['department'])); dept_token=re.sub(r'\b(bolumu|anabilim dali|programi)\b','',dept_token).strip()
         parent_hits=[dict(c,status='review',reason='parent_department_match_needs_review') for c in (parent or {}).get('candidates',[]) if dept_token and dept_token in norm(c['title']+' '+c['url'])]
         candidates=[restrict_program_scope(c,row) for c in (result or {}).get('candidates',[])]+parent_hits
-        new=dict(row); new['programAcademicYear']=yr; new['programTerm']=term; new['departmentUrl']=u or ''; new['programSources']={}
+        new=dict(row); new['programAcademicYear']=yr; new['programTerm']=term; new['departmentUrl']=u or ''; new['programSources']={}; new['programDocuments']=[]
         for k,field in FIELDS.items():
-            found,why=pick(candidates,k)
-            # A missing/failed scan is not evidence that an old document is current.
-            # Keep only independently verified current-period prior data on a failed root scan.
-            previous=(row.get('programSources') or {}).get(k,{})
-            if found is None and result and not result['rootOk'] and row.get('programAcademicYear')==yr and row.get('programTerm')==term and previous.get('status')=='verified' and row.get(field) and previous.get('url')==row[field] and allowed(row[field]):
-                found=previous; why='retained_prior_verified_after_scan_failure'
+            selected,why=select_documents(candidates,k)
+            typed=[c for c in candidates if c['type']==k]
+            incomplete=not result or not result['rootOk'] or bool(result['errors'] or result['limitReached'])
+            # Retain only a previously verified current-period document if the scan is
+            # incomplete and no competing candidate is available. Never carry old terms.
+            if not selected and not typed and incomplete and src['scanIncluded'] and row.get('programAcademicYear')==yr and row.get('programTerm')==term:
+                prior=row.get('programDocuments') or []
+                if not prior:
+                    previous=(row.get('programSources') or {}).get(k,{})
+                    prior=[previous] if row.get(field) and previous.get('url')==row[field] else []
+                selected=[c for c in prior if c.get('type')==k and c.get('status')=='verified' and allowed(c.get('url','')) and allowed(c.get('sourceUrl',''))]
+                if selected: why='retained_prior_verified_after_scan_failure'
+            new['programDocuments'].extend(selected)
+            found=selected[0] if len(selected)==1 and not selected[0].get('scopeLabel') else None
+            # Legacy consumers must not mistake a scoped document for a whole-department one.
             new[field]=found['url'] if found else ''
             if found: new['programSources'][k]=found
             if not src['scanIncluded']: why='non_program_mapping'
-            elif not result or not result['rootOk']: why='source_unavailable' if not found else why
-            elif not found and any(c['type']==k for c in candidates) and why=='no_verified_candidate': why='needs_review'
-            elif not found and why=='no_verified_candidate' and (result['errors'] or result['limitReached']): why='scan_incomplete_no_candidate'
+            elif not result or not result['rootOk']: why='source_unavailable' if not selected else why
+            elif not selected and typed and why=='no_verified_candidate': why='needs_review'
+            elif not selected and why=='no_verified_candidate' and incomplete: why='scan_incomplete_no_candidate'
             states[why]+=1
-            report.append({**dict(zip(('educationLevel','academicUnit','department'),key(row))),'type':k,'status':why,'oldUrl':row.get(field,''),'newUrl':new[field],'candidates':[c for c in candidates if c['type']==k]})
-        if any(new.get(k)!=row.get(k) for k in list(FIELDS.values())+['programAcademicYear','programTerm','programSources']): new['updatedAt']=today.isoformat()
+            report.append({**dict(zip(('educationLevel','academicUnit','department'),key(row))),'type':k,'status':why,'oldUrl':row.get(field,''),'newUrl':new[field],'selectedDocuments':selected,'candidates':typed})
+        if any(new.get(k)!=row.get(k) for k in list(FIELDS.values())+['programAcademicYear','programTerm','programSources','programDocuments']): new['updatedAt']=today.isoformat()
         records.append(new)
-    roots_ok=sum(s['rootOk'] for s in scans.values()); verified_count=sum(bool(row.get(field)) for row in records for field in FIELDS.values());
+    roots_ok=sum(s['rootOk'] for s in scans.values()); verified_count=sum(len(row['programDocuments']) for row in records);
     # Fail closed for pilot, widespread network failure, or zero verified links.
-    eligible=not args.only_host and bool(scans) and roots_ok/len(scans)>=.8 and verified_count>0
-    summary={'academicYear':yr,'term':term,'date':today.isoformat(),'programs':len(records),'roots':len(scans),'rootsOk':roots_ok,'verifiedLinks':verified_count,'statuses':dict(states),'eligibleForReviewPR':eligible,'pilotOnly':bool(args.only_host)}
+    eligible=not args.replay and not args.only_host and bool(scans) and roots_ok/len(scans)>=.8 and verified_count>0
+    summary={'academicYear':yr,'term':term,'date':today.isoformat(),'programs':len(records),'roots':len(scans),'rootsOk':roots_ok,'verifiedLinks':verified_count,'statuses':dict(states),'eligibleForReviewPR':eligible,'pilotOnly':bool(args.only_host),'replayOnly':bool(args.replay),'legacyLinks':sum(bool(row.get(field)) for row in records for field in FIELDS.values())}
     write_json(out/'academic_programs.candidate.json',records); write_json(out/'review_report.json',report); write_json(out/'scan_details.json',scans); write_json(out/'summary.json',summary)
     print(json.dumps(summary,ensure_ascii=False,indent=2))
 
