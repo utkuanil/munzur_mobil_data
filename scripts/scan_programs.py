@@ -1,0 +1,273 @@
+"""Conservative Munzur schedule discovery. Never writes the live data file.
+The candidate JSON is intended for human review before merging a PR.
+"""
+import argparse, csv, json, re, time, unicodedata, zipfile
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime
+from pathlib import Path, PurePosixPath
+from urllib.parse import urljoin, urlsplit, unquote, urlunsplit
+from zoneinfo import ZoneInfo
+import requests
+from bs4 import BeautifulSoup
+
+FIELDS = {'course':'courseSchedulePdf','midterm':'midtermPdf','final':'finalPdf','excuse':'excusePdf','makeup':'makeupPdf'}
+EXT = {'.pdf','.xls','.xlsx','.xlsm','.doc','.docx','.png','.jpg','.jpeg','.webp'}
+MONTHS = dict(zip('ocak subat mart nisan mayis haziran temmuz agustos eylul ekim kasim aralik'.split(), range(1,13)))
+
+def norm(s):
+    s = unquote(str(s or '')).replace('ı','i').replace('İ','I').lower()
+    s = ''.join(c for c in unicodedata.normalize('NFKD',s) if not unicodedata.combining(c))
+    return re.sub(r'[^a-z0-9]+',' ',s).strip()
+
+def key(row): return tuple(row[k] for k in ('educationLevel','academicUnit','department'))
+def allowed(u):
+    try:
+        p=urlsplit(u); h=p.hostname or ''
+        return p.scheme=='https' and (h=='munzur.edu.tr' or h.endswith('.munzur.edu.tr')) and not p.username and not p.password and p.port in (None,443)
+    except ValueError: return False
+
+def canonical(base,href):
+    u=urljoin(base,href); p=urlsplit(u)
+    return urlunsplit((p.scheme,p.netloc,p.path or '/',p.query,'')) if allowed(u) else ''
+
+def ext(u): return PurePosixPath(unquote(urlsplit(u).path)).suffix.lower()
+def kind(s):
+    t=norm(s)
+    if any(x in t for x in ('mezuniyet','tek ders','staj','formasyon','yaz okulu','sonuc','basvuru','itiraz','sinav takvimi','akademik takvim')): return None
+    if not any(x in t for x in ('program','cizelge','schedule')): return None
+    if 'mazeret' in t: return 'excuse'
+    if 'butunleme' in t: return 'makeup'
+    if any(x in t for x in ('final','genel sinav','yariyil sonu sinav','donem sonu sinav')): return 'final'
+    if any(x in t for x in ('vize','ara sinav','arasinav','midterm')): return 'midterm'
+    if any(x in t for x in ('ders program','ders cizelge','haftalik ders','course schedule')): return 'course'
+    return None
+
+def period(today):
+    y=today.year if today.month>=9 else today.year-1
+    return f'{y}-{y+1}', ('guz' if today.month>=9 or today.month==1 else 'bahar')
+
+def years(s):
+    out=set()
+    for a,b in re.findall(r'(?<!\d)(20\d{2}|[2-3]\d)\s*[-–—/]\s*(20\d{2}|[2-3]\d)(?!\d)',unquote(str(s))):
+        a=int(a)+(2000 if len(a)==2 else 0); b=int(b)+(2000 if len(b)==2 else 0)
+        if b==a+1: out.add(f'{a}-{b}')
+    return out
+
+def parse_date(s):
+    t=norm(s)
+    for a,b,c in re.findall(r'\b(\d{1,2}) ([a-z]+|\d{1,2}) (20\d{2})\b',t):
+        try: return date(int(c),int(b) if b.isdigit() else MONTHS[b],int(a))
+        except (ValueError,KeyError): pass
+    return None
+
+def relevance(text,published,today):
+    yr,term=period(today); ys=years(text); n=norm(text); terms={x for x in ('guz','bahar') if re.search(r'\b'+x+r'\b',n)}
+    if ys and ys!={yr}: return 'reject','other_or_conflicting_year'
+    if terms and terms!={term}: return 'reject','other_or_conflicting_term'
+    if published and published>today: return 'reject','future_publication'
+    y=int(yr[:4]); earliest=date(y,8,1) if term=='guz' else date(y+1,1,1)
+    if published and published<earliest: return 'reject','old_publication'
+    if ys=={yr} and terms=={term}: return 'verified','explicit_year_term'
+    # Date-only evidence is allowed in the unambiguous core of the active term.
+    if published and period(published)==(yr,term) and published.month not in (1,8):
+        return 'verified','current_publication_date'
+    return 'review','missing_or_ambiguous_period'
+
+def soup(raw): return BeautifulSoup(raw,'html.parser')
+def cards(doc,base):
+    seen=set()
+    for a in doc.select('a.site-news__card[href]'):
+        u=canonical(base,a['href']); title=a.select_one('.site-news__title'); dt=a.select_one('.site-news__date')
+        if not u or u in seen or title is None: continue
+        seen.add(u)
+        yield u,title.get_text(' ',strip=True),parse_date(dt.get_text(' ',strip=True)) if dt else None
+
+def menu_like(s):
+    t=norm(s)
+    return any(x in t for x in ('bilgi belge','bilgiler','belgeler','dokuman','dosyalar','ogrenci','egitim','ogretim','ders program','sinav program','ders ve sinav','duyuru','akademik')) and not any(x in t for x in ('personel','akademik takvim','akademik kadro','aday ogrenci','ogrenci topluluk','ogrenci konseyi','haberler','etkinlikler','formasyon','yaz okulu'))
+
+class Fetch:
+    def __init__(self):
+        self.s=requests.Session(); self.s.headers['User-Agent']='MunzurMobilScheduleIndex/1.0 (public university schedules)'; self.cache={}
+    def get(self,u,document=False):
+        if not allowed(u): raise ValueError('URL not allowed')
+        for _ in range(5):
+            time.sleep(.25)
+            with self.s.get(u,timeout=(8,15),allow_redirects=False,stream=True,headers={'Range':'bytes=0-8191'} if document else {}) as r:
+                if r.is_redirect:
+                    u=canonical(u,r.headers.get('Location',''))
+                    if not u: raise ValueError('redirect not allowed')
+                    continue
+                if r.status_code not in (200,206): raise ValueError(f'HTTP {r.status_code}')
+                limit=8192 if document else 4_000_000
+                chunks=[]; total=0
+                for b in r.iter_content(8192):
+                    chunks.append(b); total+=len(b)
+                    if total>=limit: break
+                raw=b''.join(chunks)
+                if not document and total>=limit: raise ValueError('HTML size limit')
+                return u,raw,r.headers.get('Content-Type','')
+        raise ValueError('redirect limit')
+    def page(self,u):
+        if u not in self.cache:
+            final,raw,ct=self.get(u)
+            if 'html' not in ct.lower() and b'<html' not in raw[:2048].lower(): raise ValueError('not HTML')
+            if urlsplit(final).hostname!=urlsplit(u).hostname: raise ValueError('cross-host HTML redirect')
+            self.cache[u]=soup(raw)
+        return self.cache[u]
+    def verify(self,u):
+        final,raw,ct=self.get(u,True); e=ext(final) or ext(u)
+        if e=='.pdf': ok=raw[:1024].find(b'%PDF-')>=0
+        elif e in ('.xls','.doc'): ok=raw.startswith(bytes.fromhex('D0CF11E0A1B11AE1'))
+        elif e in ('.xlsx','.xlsm','.docx'): ok=raw.startswith(b'PK\x03\x04')
+        elif e=='.png': ok=raw.startswith(b'\x89PNG\r\n\x1a\n')
+        elif e in ('.jpg','.jpeg'): ok=raw.startswith(b'\xff\xd8\xff')
+        elif e=='.webp': ok=raw.startswith(b'RIFF') and raw[8:12]==b'WEBP'
+        else: ok=False
+        if not ok: raise ValueError('file signature mismatch')
+        return final
+
+def candidate(u,title,published,source,kind_,today,scope='department'):
+    state,reason=relevance(title+' '+unquote(u),published,today)
+    if scope!='department' and state=='verified': state,reason='review','shared_or_parent_scope'
+    return {'type':kind_,'title':title,'publicationDate':published.isoformat() if published else '', 'sourceUrl':source,'url':u,'status':state,'reason':reason,'scope':scope}
+
+def scan_host(base,today,scope):
+    f=Fetch(); results=[]; errors=[]; seen=set(); queue=[]; host=urlsplit(base).hostname
+    def enqueue(u,title='',published=None,depth=0,rank=5):
+        if not u or urlsplit(u).hostname!=host or ext(u) in EXT or u in seen: return
+        seen.add(u); queue.append((rank,u,title,published,depth))
+    enqueue(base,rank=0); enqueue(urljoin(base,'/duyurular'),rank=0)
+    # Generic menu links are discovered from real HTML, not assumed routes.
+    visited=0; root_ok=False; verified_cache={}
+    while queue and visited<24:
+        queue.sort(key=lambda x:x[0]); _,u,parent_title,published,depth=queue.pop(0); visited+=1
+        try: doc=f.page(u)
+        except Exception as e: errors.append({'url':u,'error':str(e)}); continue
+        if u==base or u==urljoin(base,'/duyurular'): root_ok=True
+        for link,title,dt in cards(doc,u):
+            k=kind(title)
+            if not k: continue
+            state,reason=relevance(title+' '+link,dt,today)
+            if state!='reject': enqueue(link,title,dt,depth+1,1 if state=='verified' else 3)
+        heading=doc.select_one('h1'); heading=heading.get_text(' ',strip=True) if heading else ''
+        title=parent_title if kind(parent_title) else (heading or parent_title)
+        if published is None:
+            dt=doc.select_one('time, .site-detail__date') if '/duyurular/' in urlsplit(u).path else None
+            if dt: published=parse_date(dt.get_text(' ',strip=True))
+        local=[]
+        for a in doc.select('a[href]'):
+            link=canonical(u,a['href']); label=a.get_text(' ',strip=True)
+            if not link: continue
+            if ext(link) in EXT:
+                k=kind(label+' '+unquote(urlsplit(link).path)) or kind(title)
+                if not k: continue
+                # Do not inherit schedule context from an unrelated file on a mixed page.
+                if not kind(label+' '+unquote(urlsplit(link).path)) and not parent_title and not kind(heading): continue
+                c=candidate(link,' '.join(filter(None,[title,label])),published,u,k,today,scope)
+                if c['status']=='reject': continue
+                if c['status']=='verified':
+                    file_host=urlsplit(link).hostname
+                    first_path=urlsplit(link).path.strip('/').split('/')[0].lower()
+                    if file_host!=host and not (file_host=='cdn.munzur.edu.tr' and first_path==host.split('.')[0]):
+                        c.update(status='review',reason='cross_department_file_needs_review')
+                if c['status']=='verified':
+                    try:
+                        if link not in verified_cache: verified_cache[link]=f.verify(link)
+                        c['url']=verified_cache[link]
+                    except Exception as e: c.update(status='review',reason='file_check_failed: '+str(e))
+                local.append(c)
+            elif depth<2 and urlsplit(link).hostname==host and not a.select_one('.site-news__title'):
+                t=label+' '+unquote(urlsplit(link).path)
+                if menu_like(t) and '/duyurular/' not in urlsplit(link).path:
+                    enqueue(link,label,None,depth+1,2 if kind(t) else 4)
+        if kind(title) and not local and (parent_title or u!=base):
+            # HTML tables, images, or pages with no downloadable file need manual confirmation.
+            c=candidate(u,title,published,u,kind(title),today,scope)
+            if c['status']!='reject': c.update(status='review',reason='no_verified_downloadable_document'); local.append(c)
+        results.extend(local)
+    unique={}
+    for c in results:
+        k=(c['type'],c['url']); prev=unique.get(k)
+        if prev is None or (c['status']=='verified',c['publicationDate'])>(prev['status']=='verified',prev['publicationDate']): unique[k]=c
+    f.s.close()
+    return {'candidates':list(unique.values()),'errors':errors,'rootOk':root_ok,'visited':visited,'limitReached':bool(queue)}
+
+def pick(candidates,k):
+    cs=[c for c in candidates if c['type']==k and c['status']=='verified']
+    if not cs: return None,'no_verified_candidate'
+    # Multiple documents on same day may be different classes: don't silently choose.
+    rank=lambda c:(c['publicationDate'],int(any(w in norm(c['title']) for w in ('guncel','revize','guncellendi'))),int(c['reason']=='explicit_year_term'))
+    best=max(map(rank,cs)); top=[c for c in cs if rank(c)==best]
+    if len({c['url'] for c in top})!=1 or (len({c['url'] for c in cs})>1 and any(not c['publicationDate'] for c in cs)): return None,'ambiguous_multiple_documents'
+    return top[0],'verified_candidate'
+
+def read_json(p): return json.loads(Path(p).read_text(encoding='utf-8-sig'))
+def write_json(p,data): Path(p).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+
+def offline(zip_path,today,out):
+    rows=[]; counts=Counter()
+    with zipfile.ZipFile(zip_path) as z:
+        for n in z.namelist():
+            if not n.endswith('.html'): continue
+            host=n.replace('\\','/').split('/')[-1][:-5]; base='https://'+host+'/duyurular'
+            for u,title,dt in cards(soup(z.read(n)),base):
+                k=kind(title)
+                if not k: continue
+                state,reason=relevance(title+' '+u,dt,today); counts[state]+=1
+                rows.append({'host':host,'type':k,'title':title,'date':dt.isoformat() if dt else '', 'sourceUrl':u,'status':('period_match_only' if state=='verified' else state),'reason':reason})
+    write_json(out/'offline_candidates.json',rows)
+    with (out/'offline_candidates.csv').open('w',encoding='utf-8-sig',newline='') as fp:
+        w=csv.DictWriter(fp,fieldnames=list(rows[0]) if rows else ['host']); w.writeheader(); w.writerows(rows)
+    print('OFFLINE title/date candidates only:',dict(counts)); return rows
+
+def main():
+    p=argparse.ArgumentParser(); p.add_argument('--snapshot'); p.add_argument('--today'); p.add_argument('--out',default='scan_output'); p.add_argument('--workers',type=int,default=3); p.add_argument('--only-host'); args=p.parse_args()
+    today=date.fromisoformat(args.today) if args.today else datetime.now(ZoneInfo('Europe/Istanbul')).date(); yr,term=period(today)
+    out=Path(args.out); out.mkdir(parents=True,exist_ok=True)
+    if args.snapshot: offline(args.snapshot,today,out); return
+    mapping=read_json('data/program_sources.json'); old=read_json('data/academic_programs.json'); bykey={key(x):x for x in mapping}
+    if len(bykey)!=len(mapping) or len({key(x) for x in old})!=len(old) or set(bykey)!=set(map(key,old)): raise SystemExit('Mapping mismatch: update program_sources.json before scanning')
+    active=[x for x in mapping if x['scanIncluded'] and x.get('departmentUrl') and allowed(x['departmentUrl'])]
+    freq=Counter(urlsplit(x['departmentUrl']).hostname for x in active)
+    roots={x['departmentUrl']:('department' if freq[urlsplit(x['departmentUrl']).hostname]==1 else 'shared') for x in active}
+    for x in active:
+        u=x.get('unitUrl')
+        if u and allowed(u): roots.setdefault(u,'parent')
+    if args.only_host: roots={u:s for u,s in roots.items() if urlsplit(u).hostname==args.only_host}
+    def run(entry):
+        u,scope=entry; print('SCAN',u,scope,flush=True); return u,scan_host(u,today,scope)
+    with ThreadPoolExecutor(max_workers=max(1,min(args.workers,4))) as pool: scans=dict(pool.map(run,roots.items()))
+    records=[]; report=[]; states=Counter()
+    for row in old:
+        src=bykey[key(row)]; u=src.get('departmentUrl'); result=scans.get(u); parent=scans.get(src.get('unitUrl'))
+        # Parent pages can be shared across departments. Preserve their links for review, never automatically assign them.
+        dept_token=norm(re.sub(r'\([^)]*\)','',src['department'])); dept_token=re.sub(r'\b(bolumu|anabilim dali|programi)\b','',dept_token).strip()
+        parent_hits=[dict(c,status='review',reason='parent_department_match_needs_review') for c in (parent or {}).get('candidates',[]) if dept_token and dept_token in norm(c['title']+' '+c['url'])]
+        candidates=(result or {}).get('candidates',[])+parent_hits
+        new=dict(row); new['programAcademicYear']=yr; new['programTerm']=term; new['departmentUrl']=u or ''; new['programSources']={}
+        for k,field in FIELDS.items():
+            found,why=pick(candidates,k)
+            # A missing/failed scan is not evidence that an old document is current.
+            # Keep only independently verified current-period prior data on a failed root scan.
+            previous=(row.get('programSources') or {}).get(k,{})
+            if found is None and result and not result['rootOk'] and row.get('programAcademicYear')==yr and row.get('programTerm')==term and previous.get('status')=='verified' and row.get(field) and previous.get('url')==row[field] and allowed(row[field]):
+                found=previous; why='retained_prior_verified_after_scan_failure'
+            new[field]=found['url'] if found else ''
+            if found: new['programSources'][k]=found
+            if not src['scanIncluded']: why='non_program_mapping'
+            elif not result or not result['rootOk']: why='source_unavailable' if not found else why
+            elif not found and any(c['type']==k for c in candidates) and why=='no_verified_candidate': why='needs_review'
+            states[why]+=1
+            report.append({**dict(zip(('educationLevel','academicUnit','department'),key(row))),'type':k,'status':why,'oldUrl':row.get(field,''),'newUrl':new[field],'candidates':[c for c in candidates if c['type']==k]})
+        if any(new.get(k)!=row.get(k) for k in list(FIELDS.values())+['programAcademicYear','programTerm','programSources']): new['updatedAt']=today.isoformat()
+        records.append(new)
+    roots_ok=sum(s['rootOk'] for s in scans.values()); verified_count=sum(bool(row.get(field)) for row in records for field in FIELDS.values());
+    # Fail closed for pilot, widespread network failure, or zero verified links.
+    eligible=not args.only_host and bool(scans) and roots_ok/len(scans)>=.8 and verified_count>0
+    summary={'academicYear':yr,'term':term,'date':today.isoformat(),'programs':len(records),'roots':len(scans),'rootsOk':roots_ok,'verifiedLinks':verified_count,'statuses':dict(states),'eligibleForReviewPR':eligible,'pilotOnly':bool(args.only_host)}
+    write_json(out/'academic_programs.candidate.json',records); write_json(out/'review_report.json',report); write_json(out/'scan_details.json',scans); write_json(out/'summary.json',summary)
+    print(json.dumps(summary,ensure_ascii=False,indent=2))
+
+if __name__=='__main__': main()

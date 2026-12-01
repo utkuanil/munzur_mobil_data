@@ -1,0 +1,1002 @@
+[
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Avlama ve İşleme Teknolojisi Anabilim Dalı (YL)",
+    "departmentUrl": "https://aitabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Beden Eğitimi ve Spor Anabilim Dalı (YL)",
+    "departmentUrl": "https://besyoabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Bilgisayar Mühendisliği Anabilim Dalı (YL)",
+    "departmentUrl": "https://bilabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Biyoloji Anabilim Dalı (YL)",
+    "departmentUrl": "https://biyolojiabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Biyoteknoloji Anabilim Dalı (YL)",
+    "departmentUrl": "https://biyotekabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Coğrafya Anabilim Dalı (YL)",
+    "departmentUrl": "https://cografyaabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Çevre Mühendisliği Anabilim Dalı (YL)",
+    "departmentUrl": "https://cevreabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Gıda Mühendisliği Anabilim Dalı (YL)",
+    "departmentUrl": "https://gidaabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Halk Sağlığı Hemşireliği Anabilim Dalı (YL)",
+    "departmentUrl": "https://hshabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Hesaplamalı Bilimler ve Mühendislik Anabilim Dalı (YL)",
+    "departmentUrl": "https://hesapabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "İnşaat Mühendisliği Anabilim Dalı (YL)",
+    "departmentUrl": "https://insaatabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "İş Sağlığı ve Güvenliği Anabilim Dalı (YL)",
+    "departmentUrl": "https://isgabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "İşletme Anabilim Dalı (YL)",
+    "departmentUrl": "https://isletmeabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Kimyasal Teknolojiler Anabilim Dalı (YL-DR)",
+    "departmentUrl": "https://kimyaabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Kültür ve Sanat Yönetimi Anabilim Dalı (YL)",
+    "departmentUrl": "https://kulturabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Makine Mühendisliği Anabilim Dalı (YL)",
+    "departmentUrl": "https://makineabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Mühendislik Yönetimi Anabilim Dalı (YL)",
+    "departmentUrl": "https://muhyonabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Siyaset Bilimi ve Kamu Yönetimi Anabilim Dalı (YL)",
+    "departmentUrl": "https://sbkyabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Siyaset Bilimi ve Uluslararası İlişkiler Anabilim Dalı (YL)",
+    "departmentUrl": "https://sibulabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Sosyoloji Anabilim Dalı (YL)",
+    "departmentUrl": "https://sosyolojiabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Stratejik Hammaddeler ve İleri Teknoloji Uygulamaları Anabilim Dalı (YL-DR)",
+    "departmentUrl": "https://shituabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Su Ürünleri Anabilim Dalı (YL-DR)",
+    "departmentUrl": "https://suurunleriabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Tarih Anabilim Dalı (YL)",
+    "departmentUrl": "https://tarihabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Türk Dili ve Edebiyatı Anabilim Dalı (YL)",
+    "departmentUrl": "https://tdeabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisansüstü",
+    "academicUnit": "Lisansüstü Eğitim Enstitüsü",
+    "department": "Uluslararası İşletmecilik ve Finansal Yönetim (DR)",
+    "departmentUrl": "https://uifyabd.munzur.edu.tr/",
+    "unitUrl": "https://lee.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Edebiyat Fakültesi",
+    "department": "Türk Dili Ve Edebiyatı",
+    "departmentUrl": "https://tde.munzur.edu.tr/",
+    "unitUrl": "https://edebiyat.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Edebiyat Fakültesi",
+    "department": "Batı Dilleri Ve Edebiyatları",
+    "departmentUrl": "https://batidilleri.munzur.edu.tr/",
+    "unitUrl": "https://edebiyat.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Edebiyat Fakültesi",
+    "department": "Doğu Dilleri Ve Edebiyatları",
+    "departmentUrl": "https://dogudilleri.munzur.edu.tr/",
+    "unitUrl": "https://edebiyat.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Edebiyat Fakültesi",
+    "department": "Felsefe",
+    "departmentUrl": "https://felsefe.munzur.edu.tr/",
+    "unitUrl": "https://edebiyat.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Edebiyat Fakültesi",
+    "department": "Sosyoloji",
+    "departmentUrl": "https://sosyoloji.munzur.edu.tr/",
+    "unitUrl": "https://edebiyat.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Edebiyat Fakültesi",
+    "department": "Tarih",
+    "departmentUrl": "https://tarih.munzur.edu.tr/",
+    "unitUrl": "https://edebiyat.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Edebiyat Fakültesi",
+    "department": "Coğrafya",
+    "departmentUrl": "https://cografya.munzur.edu.tr/",
+    "unitUrl": "https://edebiyat.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Edebiyat Fakültesi",
+    "department": "Psikoloji",
+    "departmentUrl": "https://psikoloji.munzur.edu.tr/",
+    "unitUrl": "https://edebiyat.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "Gastronomi ve Mutfak Sanatları",
+    "departmentUrl": "https://gastronomi.munzur.edu.tr/",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "Mimarlık",
+    "departmentUrl": "https://mimarlik.munzur.edu.tr/",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "Müzik",
+    "departmentUrl": "https://muzik.munzur.edu.tr/",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "Resim",
+    "departmentUrl": "https://resim.munzur.edu.tr/",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "İç Mimarlık Tasarımı",
+    "departmentUrl": "https://icmimarlik.munzur.edu.tr/",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "Endüstri Ürünleri Tasarım",
+    "departmentUrl": "https://gsf.munzur.edu.tr/bolumler",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "Fotoğraf",
+    "departmentUrl": "https://gsf.munzur.edu.tr/bolumler",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "Grafik",
+    "departmentUrl": "https://grafik.munzur.edu.tr/",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "Moda ve Tekstil Tasarımı",
+    "departmentUrl": "https://gsf.munzur.edu.tr/bolumler",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "Peyzaj Mimarlık",
+    "departmentUrl": "https://gsf.munzur.edu.tr/bolumler",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "Sahne Sanatları",
+    "departmentUrl": "https://sahne.munzur.edu.tr/",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "Şehir ve Bölge Planlama",
+    "departmentUrl": "https://gsf.munzur.edu.tr/bolumler",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
+    "department": "Temel Sanat Bilimleri",
+    "departmentUrl": "https://tsb.munzur.edu.tr/",
+    "unitUrl": "https://gsf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "İktisadi ve İdari Bilimler Fakültesi",
+    "department": "Sağlık Yönetimi",
+    "departmentUrl": "https://saglikyon.munzur.edu.tr/",
+    "unitUrl": "https://iibf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "İktisadi ve İdari Bilimler Fakültesi",
+    "department": "Uluslar Arası Ticaret ve İşletmecilik",
+    "departmentUrl": "https://utib.munzur.edu.tr/",
+    "unitUrl": "https://iibf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "İktisadi ve İdari Bilimler Fakültesi",
+    "department": "Finans ve Bankacılık",
+    "departmentUrl": "https://finans.munzur.edu.tr/",
+    "unitUrl": "https://iibf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "İktisadi ve İdari Bilimler Fakültesi",
+    "department": "Siyaset Bilimi ve Kamu Yönetimi",
+    "departmentUrl": "https://sbky.munzur.edu.tr/",
+    "unitUrl": "https://iibf.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "İletişim Fakültesi",
+    "department": "Gazetecilik",
+    "departmentUrl": "https://gazetecilik.munzur.edu.tr/",
+    "unitUrl": "https://iletisim.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "İletişim Fakültesi",
+    "department": "Halkla İlişkiler ve Tanıtım",
+    "departmentUrl": "https://hit.munzur.edu.tr/",
+    "unitUrl": "https://iletisim.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "İletişim Fakültesi",
+    "department": "Radyo, Televizyon ve Sinema",
+    "departmentUrl": "https://rts.munzur.edu.tr/",
+    "unitUrl": "https://iletisim.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Mühendislik Fakültesi",
+    "department": "Bilgisayar Mühendisliği",
+    "departmentUrl": "https://bilmuh.munzur.edu.tr/",
+    "unitUrl": "https://muhendislik.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Mühendislik Fakültesi",
+    "department": "İnşaat Mühendisliği",
+    "departmentUrl": "https://insaatmuh.munzur.edu.tr/",
+    "unitUrl": "https://muhendislik.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Mühendislik Fakültesi",
+    "department": "Elektrik Elektronik Mühendisliği",
+    "departmentUrl": "https://eem.munzur.edu.tr/",
+    "unitUrl": "https://muhendislik.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Mühendislik Fakültesi",
+    "department": "Endüstri Mühendisliği",
+    "departmentUrl": "https://endustri.munzur.edu.tr/",
+    "unitUrl": "https://muhendislik.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Mühendislik Fakültesi",
+    "department": "Makina Mühendisliği",
+    "departmentUrl": "https://makmuh.munzur.edu.tr/",
+    "unitUrl": "https://muhendislik.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Sağlık Bilimleri Fakültesi",
+    "department": "Çocuk Gelişimi",
+    "departmentUrl": "https://cocukgelisimi.munzur.edu.tr/",
+    "unitUrl": "https://saglik.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Sağlık Bilimleri Fakültesi",
+    "department": "Hemşirelik",
+    "departmentUrl": "https://hemsirelik.munzur.edu.tr/",
+    "unitUrl": "https://saglik.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Sağlık Bilimleri Fakültesi",
+    "department": "Ebelik",
+    "departmentUrl": "https://ebelik.munzur.edu.tr/",
+    "unitUrl": "https://saglik.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Sağlık Bilimleri Fakültesi",
+    "department": "Beslenme ve Diyetetik",
+    "departmentUrl": "https://beslenme.munzur.edu.tr/",
+    "unitUrl": "https://saglik.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Sağlık Bilimleri Fakültesi",
+    "department": "Acil Yardım ve Afet Yönetimi",
+    "departmentUrl": "https://ayay.munzur.edu.tr/",
+    "unitUrl": "https://saglik.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Sağlık Bilimleri Fakültesi",
+    "department": "Fizyoterapi ve Rehabilitasyon",
+    "departmentUrl": "https://fizyoterapi.munzur.edu.tr/",
+    "unitUrl": "https://saglik.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Sağlık Bilimleri Fakültesi",
+    "department": "Sosyal Hizmet",
+    "departmentUrl": "https://sosyalhizmet.munzur.edu.tr/",
+    "unitUrl": "https://saglik.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Spor Bilimleri Fakültesi",
+    "department": "Antrenörlük Eğitimi",
+    "departmentUrl": "https://antrenorluk.munzur.edu.tr/",
+    "unitUrl": "https://spor.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Spor Bilimleri Fakültesi",
+    "department": "Beden Eğitimi ve Spor",
+    "departmentUrl": "https://besyo.munzur.edu.tr/",
+    "unitUrl": "https://spor.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Spor Bilimleri Fakültesi",
+    "department": "Rekreasyon",
+    "departmentUrl": "https://rekreasyon.munzur.edu.tr/",
+    "unitUrl": "https://spor.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Spor Bilimleri Fakültesi",
+    "department": "Spor Yöneticiliği",
+    "departmentUrl": "https://sporyon.munzur.edu.tr/",
+    "unitUrl": "https://spor.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Su Ürünleri Fakültesi",
+    "department": "Temel Bilimler",
+    "departmentUrl": "https://sutemel.munzur.edu.tr/",
+    "unitUrl": "https://sufak.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Su Ürünleri Fakültesi",
+    "department": "Avlama ve İşleme Teknolojisi",
+    "departmentUrl": "https://ait.munzur.edu.tr/",
+    "unitUrl": "https://sufak.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Su Ürünleri Fakültesi",
+    "department": "Su Ürünleri Yetiştiriciliği",
+    "departmentUrl": "https://suyet.munzur.edu.tr/",
+    "unitUrl": "https://sufak.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Hukuk",
+    "departmentUrl": "https://tmyohukuk.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Otel, Lokanta ve İkram Hizmetleri",
+    "departmentUrl": "https://tmyooli.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Bilgisayar Teknolojileri",
+    "departmentUrl": "https://tmyobil.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Büro Hizmetleri ve Sekreterlik",
+    "departmentUrl": "https://tmyoburo.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Çocuk Bakımı ve Gençlik Hizmetleri",
+    "departmentUrl": "https://tmyococuk.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Elektrik ve Enerji",
+    "departmentUrl": "https://tmyoelektrik.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Sağlık Bakım Hizmetleri",
+    "departmentUrl": "https://tmyosaglik.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Gıda İşleme",
+    "departmentUrl": "https://tmyogida.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Mimarlık ve Şehir Planlama",
+    "departmentUrl": "https://tmyomimseh.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "İnşaat",
+    "departmentUrl": "https://tmyoinsaat.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Yönetim ve Organizasyon",
+    "departmentUrl": "https://tmyoyonorg.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Kimya ve Kimyasal İşleme Teknolojileri",
+    "departmentUrl": "https://tmyokimya.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Finans, Bankacılık ve Sigortacılık",
+    "departmentUrl": "https://tmyofinans.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Makine ve Metal Teknolojileri",
+    "departmentUrl": "https://tmyomakine.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Tasarım",
+    "departmentUrl": "https://tmyotasarim.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Muhasebe ve Vergi",
+    "departmentUrl": "https://tmyomuhasebe.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Bitkisel ve Hayvansal Üretim",
+    "departmentUrl": "https://tmyobhu.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Saç ve Güzellik Hizmetleri",
+    "departmentUrl": "https://tmyosac.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Sosyal Hizmet ve Danışmanlık",
+    "departmentUrl": "https://tmyosh.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Tıbbi Hizmetler ve Teknikler",
+    "departmentUrl": "https://tmyotiht.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Tunceli Meslek Yüksekokulu",
+    "department": "Yabancı Diller ve Kültürler",
+    "departmentUrl": "https://tmyoydk.munzur.edu.tr/",
+    "unitUrl": "https://tmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Çemişgezek Meslek Yüksekokulu",
+    "department": "Bilgisayar Teknolojileri",
+    "departmentUrl": "https://cmyobil.munzur.edu.tr/",
+    "unitUrl": "https://cmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Çemişgezek Meslek Yüksekokulu",
+    "department": "Finans Bankacılık ve Sigortacılık",
+    "departmentUrl": "https://cmyofinans.munzur.edu.tr/",
+    "unitUrl": "https://cmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Çemişgezek Meslek Yüksekokulu",
+    "department": "Büro Hizmetleri ve Sekreterlik",
+    "departmentUrl": "https://cmyoburo.munzur.edu.tr/",
+    "unitUrl": "https://cmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Çemişgezek Meslek Yüksekokulu",
+    "department": "Çocuk Bakımı ve Gençlik Hizmetleri",
+    "departmentUrl": "https://cmyococuk.munzur.edu.tr/",
+    "unitUrl": "https://cmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Çemişgezek Meslek Yüksekokulu",
+    "department": "İnşaat",
+    "departmentUrl": "https://cmyoinsaat.munzur.edu.tr/",
+    "unitUrl": "https://cmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Çemişgezek Meslek Yüksekokulu",
+    "department": "Mülkiyet Koruma ve Güvenlik",
+    "departmentUrl": "https://cmyomulkiyet.munzur.edu.tr/",
+    "unitUrl": "https://cmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Pertek Sakine Genç Meslek Yüksekokulu",
+    "department": "Mimarlık ve Şehir Planlama",
+    "departmentUrl": "https://pmyomimseh.munzur.edu.tr/",
+    "unitUrl": "https://pmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Pertek Sakine Genç Meslek Yüksekokulu",
+    "department": "Veterinerlik",
+    "departmentUrl": "https://pmyoveterinerlik.munzur.edu.tr/",
+    "unitUrl": "https://pmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Pertek Sakine Genç Meslek Yüksekokulu",
+    "department": "Otel, Lokanta ve İkram Hizmetleri",
+    "departmentUrl": "https://pmyooli.munzur.edu.tr/",
+    "unitUrl": "https://pmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Pertek Sakine Genç Meslek Yüksekokulu",
+    "department": "Yabancı Diller ve Kültürler",
+    "departmentUrl": "https://pmyoydk.munzur.edu.tr/",
+    "unitUrl": "https://pmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Pertek Sakine Genç Meslek Yüksekokulu",
+    "department": "Finans, Bankacılık ve Sigortacılık",
+    "departmentUrl": "https://pmyofinans.munzur.edu.tr/",
+    "unitUrl": "https://pmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Pertek Sakine Genç Meslek Yüksekokulu",
+    "department": "Yönetim ve Organizasyon",
+    "departmentUrl": "https://pmyoyonorg.munzur.edu.tr/",
+    "unitUrl": "https://pmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Pertek Sakine Genç Meslek Yüksekokulu",
+    "department": "Tıbbi Hizmetler ve Teknikler",
+    "departmentUrl": "https://pmyotht.munzur.edu.tr/",
+    "unitUrl": "https://pmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Ön Lisans",
+    "academicUnit": "Pertek Sakine Genç Meslek Yüksekokulu",
+    "department": "Motorlu Araçlar ve Ulaştırma Teknolojileri",
+    "departmentUrl": "https://pmyoulasim.munzur.edu.tr/",
+    "unitUrl": "https://pmyo.munzur.edu.tr/",
+    "scanIncluded": true
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Rektörlüğe Bağlı Bölümler",
+    "department": "Atatürk İlkeleri ve İnkılap Tarihi Bölümü",
+    "departmentUrl": "https://aiit.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Rektörlüğe Bağlı Bölümler",
+    "department": "Beden Eğitimi ve Spor Bölümü",
+    "departmentUrl": "https://rbesyo.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Rektörlüğe Bağlı Bölümler",
+    "department": "Enformatik Bölümü",
+    "departmentUrl": "https://enformatik.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Rektörlüğe Bağlı Bölümler",
+    "department": "Güzel Sanatlar Bölümü",
+    "departmentUrl": "https://rgsb.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Rektörlüğe Bağlı Bölümler",
+    "department": "Türk Dili Bölümü",
+    "departmentUrl": "https://rturkdili.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Rektörlüğe Bağlı Bölümler",
+    "department": "Yabancı Diller Bölümü",
+    "departmentUrl": "https://rydb.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Rektörlüğe Bağlı Bölümler",
+    "department": "Çeviri ve Redaksiyon Birimi Koordinatörlüğü",
+    "departmentUrl": "https://ceviri.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Rektörlüğe Bağlı Bölümler",
+    "department": "Afet ve Acil Durum Arama Kurtarma Birimi (MUAK)",
+    "departmentUrl": "https://afet.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Araştırma Merkezleri",
+    "department": "Türkçe Öğretimi Uygulama ve Araştırma Merkezi (TÖMER)",
+    "departmentUrl": "https://tomer.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Araştırma Merkezleri",
+    "department": "Alevilik Uyg. ve Arş. Merkezi",
+    "departmentUrl": "https://alevilik.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Araştırma Merkezleri",
+    "department": "İnsani ve Sosyal Sorunlar Uyg. ve Arş. Merkezi",
+    "departmentUrl": "https://sosyalsorunlar.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Araştırma Merkezleri",
+    "department": "Deney Hayvanları Uyg. ve Arş. Merkezi",
+    "departmentUrl": "https://deneyuam.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Araştırma Merkezleri",
+    "department": "Kadın ve Aile Çalışmaları Uyg. ve Arş. M.",
+    "departmentUrl": "https://kadincuam.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Araştırma Merkezleri",
+    "department": "Küçükbaş Hayvancılık Eğt. Uyg. ve Arş. M.",
+    "departmentUrl": "https://kucukbasuam.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Araştırma Merkezleri",
+    "department": "Su Ürünleri Uyg. ve Arş. M.",
+    "departmentUrl": "https://suuam.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Araştırma Merkezleri",
+    "department": "Sürekli Eğt. Uyg. ve Arş. M.",
+    "departmentUrl": "https://sem.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Araştırma Merkezleri",
+    "department": "Ölçme ve Değerlendirme Uyg. ve Arş. M.",
+    "departmentUrl": "https://odem.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  },
+  {
+    "educationLevel": "Lisans",
+    "academicUnit": "Araştırma Merkezleri",
+    "department": "Kariyer Planlama Uyg. ve Arş. M.",
+    "departmentUrl": "https://kariyer.munzur.edu.tr/",
+    "unitUrl": null,
+    "scanIncluded": false
+  }
+]
