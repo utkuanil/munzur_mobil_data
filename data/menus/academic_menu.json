@@ -3,39 +3,118 @@
     "title": "Enstitü",
     "items": [
       {
-      "title": "Lisansüstü Eğitim Enstitüsü",
-      "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/Pages/Default.aspx",
-      "children": [
-        { "title": "Avlama ve İşleme Teknolojisi Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/avlama/Pages/Default.aspx" },
-        { "title": "Beden Eğitimi ve Spor Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/bes/Pages/Default.aspx" },
-        { "title": "Bilgisayar Mühendisliği Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/bilgisayar/Pages/Default.aspx" },
-        { "title": "Biyoloji Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/biyoloji/Pages/Default.aspx" },
-        { "title": "Biyoteknoloji Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/biyoteknoloji/Pages/Default.aspx" },
-        { "title": "Coğrafya Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/cografya/Pages/Default.aspx" },
-        { "title": "Çevre Mühendisliği Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/cevre/Pages/Default.aspx" },
-        { "title": "Gıda Mühendisliği Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/gida/Pages/Default.aspx" },
-        { "title": "Halk Sağlığı Hemşireliği Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/halksaghem/Pages/Default.aspx" },
-        { "title": "Hesaplamalı Bilimler ve Mühendislik Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/hesaplamali/Pages/Default.aspx" },
-        { "title": "İnşaat Mühendisliği Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/insaat/Pages/Default.aspx" },
-        { "title": "İş Sağlığı ve Güvenliği Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/isg/Pages/Default.aspx" },
-        { "title": "İşletme Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/isletme/Pages/Default.aspx" },
-        { "title": "Kimyasal Teknolojiler Anabilim Dalı (YL-DR)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/kimyasal/Pages/Default.aspx" },
-        { "title": "Kültür ve Sanat Yönetimi Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/kultursanat/Pages/Default.aspx" },
-        { "title": "Makine Mühendisliği Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/makine/Pages/Default.aspx" },
-        { "title": "Mühendislik Yönetimi Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/muhyon/Pages/Default.aspx" },
-        { "title": "Siyaset Bilimi ve Kamu Yönetimi Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/sbkamu/Pages/Default.aspx" },
-        { "title": "Siyaset Bilimi ve Uluslararası İlişkiler Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/sbui/Pages/Default.aspx" },
-        { "title": "Sosyoloji Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/sosyoloji/Pages/Default.aspx" },
-        { "title": "Stratejik Hammaddeler ve İleri Teknoloji Uygulamaları Anabilim Dalı (YL-DR)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/stratejik/Pages/Default.aspx" },
-        { "title": "Su Ürünleri Anabilim Dalı (YL-DR)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/su/Pages/Default.aspx" },
-        { "title": "Tarih Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/tarih/Pages/Default.aspx" },
-        { "title": "Türk Dili ve Edebiyatı Anabilim Dalı (YL)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/turkdili/Pages/Default.aspx" },
-        { "title": "Uluslararası İşletmecilik ve Finansal Yönetim (DR)", "url": "https://www.munzur.edu.tr/birimler/akademik/enstituler/lisansustu/abd/uisletmecilik/Pages/Default.aspx" }
-      ]
-    },
+        "title": "Lisansüstü Eğitim Enstitüsü",
+        "url": "https://lee.munzur.edu.tr/",
+        "children": [
+          {
+            "title": "Avlama ve İşleme Teknolojisi Anabilim Dalı (YL)",
+            "url": "https://aitabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Beden Eğitimi ve Spor Anabilim Dalı (YL)",
+            "url": "https://besyoabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Bilgisayar Mühendisliği Anabilim Dalı (YL)",
+            "url": "https://bilabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Biyoloji Anabilim Dalı (YL)",
+            "url": "https://biyolojiabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Biyoteknoloji Anabilim Dalı (YL)",
+            "url": "https://biyotekabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Coğrafya Anabilim Dalı (YL)",
+            "url": "https://cografyaabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Çevre Mühendisliği Anabilim Dalı (YL)",
+            "url": "https://cevreabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Gıda Mühendisliği Anabilim Dalı (YL)",
+            "url": "https://gidaabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Halk Sağlığı Hemşireliği Anabilim Dalı (YL)",
+            "url": "https://hshabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Hesaplamalı Bilimler ve Mühendislik Anabilim Dalı (YL)",
+            "url": "https://hesapabd.munzur.edu.tr/"
+          },
+          {
+            "title": "İnşaat Mühendisliği Anabilim Dalı (YL)",
+            "url": "https://insaatabd.munzur.edu.tr/"
+          },
+          {
+            "title": "İş Sağlığı ve Güvenliği Anabilim Dalı (YL)",
+            "url": "https://isgabd.munzur.edu.tr/"
+          },
+          {
+            "title": "İşletme Anabilim Dalı (YL)",
+            "url": "https://isletmeabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Kimyasal Teknolojiler Anabilim Dalı (YL-DR)",
+            "url": "https://kimyaabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Kültür ve Sanat Yönetimi Anabilim Dalı (YL)",
+            "url": "https://kulturabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Makine Mühendisliği Anabilim Dalı (YL)",
+            "url": "https://makineabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Mühendislik Yönetimi Anabilim Dalı (YL)",
+            "url": "https://muhyonabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Siyaset Bilimi ve Kamu Yönetimi Anabilim Dalı (YL)",
+            "url": "https://sbkyabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Siyaset Bilimi ve Uluslararası İlişkiler Anabilim Dalı (YL)",
+            "url": "https://sibulabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Sosyoloji Anabilim Dalı (YL)",
+            "url": "https://sosyolojiabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Stratejik Hammaddeler ve İleri Teknoloji Uygulamaları Anabilim Dalı (YL-DR)",
+            "url": "https://shituabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Su Ürünleri Anabilim Dalı (YL-DR)",
+            "url": "https://suurunleriabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Tarih Anabilim Dalı (YL)",
+            "url": "https://tarihabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Türk Dili ve Edebiyatı Anabilim Dalı (YL)",
+            "url": "https://tdeabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Uluslararası İşletmecilik ve Finansal Yönetim (DR)",
+            "url": "https://uifyabd.munzur.edu.tr/"
+          },
+          {
+            "title": "Sağlık Bilişimi Yönetimi Anabilim Dalı",
+            "url": "https://sbyabd.munzur.edu.tr/"
+          }
+        ]
+      },
       {
         "title": "Stratejik Hammaddeler ve İleri Teknoloji Uygulamaları İhtisaslaşma Koordinatörlüğü",
-        "url": "https://www.munzur.edu.tr/birimler/idari/shitu/Pages/shitu.aspx"
+        "url": "https://ihtisaslasma.munzur.edu.tr/"
       }
     ]
   },
@@ -47,228 +126,264 @@
         "children": [
           {
             "title": "Türk Dili Ve Edebiyatı",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/edebiyat/bolumler/turk/Pages/Default.aspx"
+            "url": "https://tde.munzur.edu.tr/"
           },
           {
             "title": "Batı Dilleri Ve Edebiyatları",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/edebiyat/bolumler/bati/Pages/Default.aspx"
+            "url": "https://batidilleri.munzur.edu.tr/"
           },
           {
             "title": "Doğu Dilleri Ve Edebiyatları",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/edebiyat/bolumler/dogu/Pages/Default.aspx"
+            "url": "https://dogudilleri.munzur.edu.tr/"
           },
           {
             "title": "Felsefe",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/edebiyat/bolumler/felsefe/Pages/Default.aspx"
+            "url": "https://felsefe.munzur.edu.tr/"
           },
           {
             "title": "Sosyoloji",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/edebiyat/bolumler/sosyoloji/Pages/Default.aspx"
+            "url": "https://sosyoloji.munzur.edu.tr/"
           },
           {
             "title": "Tarih",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/edebiyat/bolumler/tarih/Pages/Default.aspx"
+            "url": "https://tarih.munzur.edu.tr/"
           },
           {
             "title": "Coğrafya",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/edebiyat/bolumler/cografya/Pages/Default.aspx"
+            "url": "https://cografya.munzur.edu.tr/"
           },
           {
             "title": "Psikoloji",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/edebiyat/bolumler/psikoloji/Pages/Default.aspx"
+            "url": "https://psikoloji.munzur.edu.tr/"
+          },
+          {
+            "title": "Zaza Dili ve Edebiyatı",
+            "url": "https://zazadili.munzur.edu.tr/"
           }
-        ]
+        ],
+        "url": "https://edebiyat.munzur.edu.tr/"
       },
       {
         "title": "Güzel Sanatlar, Tasarım ve Mimarlık Fakültesi",
         "children": [
           {
             "title": "Gastronomi ve Mutfak Sanatları",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/bolumler/gastronomi/Pages/Default.aspx"
+            "url": "https://gastronomi.munzur.edu.tr/"
           },
           {
             "title": "Mimarlık",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/bolumler/mimarlik/Pages/Default.aspx"
+            "url": "https://mimarlik.munzur.edu.tr/"
           },
           {
             "title": "Müzik",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/bolumler/muzik/Pages/Default.aspx"
+            "url": "https://muzik.munzur.edu.tr/"
           },
           {
             "title": "Resim",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/bolumler/resim/Pages/Default.aspx"
+            "url": "https://resim.munzur.edu.tr/"
           },
           {
             "title": "İç Mimarlık Tasarımı",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/bolumler/icmimarlik/Pages/Default.aspx"
+            "url": "https://icmimarlik.munzur.edu.tr/"
           },
           {
             "title": "Endüstri Ürünleri Tasarım",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/Pages/bolumler.aspx"
+            "url": "https://gsf.munzur.edu.tr/bolumler"
           },
           {
             "title": "Fotoğraf",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/bolumler/fotograf/Pages/Default.aspx"
+            "url": "https://gsf.munzur.edu.tr/bolumler"
           },
           {
             "title": "Grafik",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/bolumler/grafik/Pages/Default.aspx"
+            "url": "https://grafik.munzur.edu.tr/"
           },
           {
             "title": "Moda ve Tekstil Tasarımı",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/bolumler/moda/Pages/Default.aspx"
+            "url": "https://gsf.munzur.edu.tr/bolumler"
           },
           {
             "title": "Peyzaj Mimarlık",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/Pages/bolumler.aspx"
+            "url": "https://gsf.munzur.edu.tr/bolumler"
           },
           {
             "title": "Sahne Sanatları",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/bolumler/sahne/Pages/Default.aspx"
+            "url": "https://sahne.munzur.edu.tr/"
           },
           {
             "title": "Şehir ve Bölge Planlama",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/Pages/bolumler.aspx"
+            "url": "https://gsf.munzur.edu.tr/bolumler"
           },
           {
             "title": "Temel Sanat Bilimleri",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/gsf/bolumler/temel/Pages/Default.aspx"
+            "url": "https://tsb.munzur.edu.tr/"
           }
-        ]
+        ],
+        "url": "https://gsf.munzur.edu.tr/"
       },
       {
         "title": "İktisadi ve İdari Bilimler Fakültesi",
         "children": [
           {
             "title": "Sağlık Yönetimi",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/iibf/bolumler/sby/Pages/Default.aspx"
+            "url": "https://saglikyon.munzur.edu.tr/"
           },
           {
             "title": "Uluslar Arası Ticaret ve İşletmecilik",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/iibf/bolumler/ulistic/Pages/Default.aspx"
+            "url": "https://utib.munzur.edu.tr/"
           },
           {
             "title": "Finans ve Bankacılık",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/iibf/bolumler/bvf/Pages/Default.aspx"
+            "url": "https://finans.munzur.edu.tr/"
           },
           {
             "title": "Siyaset Bilimi ve Kamu Yönetimi",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/iibf/bolumler/siyaset/Pages/Default.aspx"
+            "url": "https://sbky.munzur.edu.tr/"
+          },
+          {
+            "title": "Ekonometri",
+            "url": "https://ekonometri.munzur.edu.tr/"
+          },
+          {
+            "title": "Maliye",
+            "url": "https://maliye.munzur.edu.tr/"
+          },
+          {
+            "title": "Sağlık Kurumları Yöneticiliği",
+            "url": "https://sky.munzur.edu.tr/"
+          },
+          {
+            "title": "Siyaset Bilimi ve Uluslararası İlişkiler",
+            "url": "https://sibul.munzur.edu.tr/"
+          },
+          {
+            "title": "İktisat",
+            "url": "https://iktisat.munzur.edu.tr/"
+          },
+          {
+            "title": "İşletme",
+            "url": "https://isletme.munzur.edu.tr/"
           }
-        ]
+        ],
+        "url": "https://iibf.munzur.edu.tr/"
       },
       {
         "title": "İletişim Fakültesi",
         "children": [
           {
             "title": "Gazetecilik",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/iletisim/bolumler/gazetecilik/Pages/Default.aspx"
+            "url": "https://gazetecilik.munzur.edu.tr/"
           },
           {
             "title": "Halkla İlişkiler ve Tanıtım",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/iletisim/bolumler/halkla/Pages/Default.aspx"
+            "url": "https://hit.munzur.edu.tr/"
           },
           {
             "title": "Radyo, Televizyon ve Sinema",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/iletisim/bolumler/radyo/Pages/Default.aspx"
+            "url": "https://rts.munzur.edu.tr/"
           }
-        ]
+        ],
+        "url": "https://iletisim.munzur.edu.tr/"
       },
       {
         "title": "Mühendislik Fakültesi",
         "children": [
           {
             "title": "Bilgisayar Mühendisliği",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/muhendislik/bolumler/bilgisayar/Pages/default.aspx"
+            "url": "https://bilmuh.munzur.edu.tr/"
           },
           {
             "title": "İnşaat Mühendisliği",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/muhendislik/bolumler/insaat/Pages/Default.aspx"
+            "url": "https://insaatmuh.munzur.edu.tr/"
           },
           {
             "title": "Elektrik Elektronik Mühendisliği",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/muhendislik/bolumler/elektrik/Pages/Default.aspx"
+            "url": "https://eem.munzur.edu.tr/"
           },
           {
             "title": "Endüstri Mühendisliği",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/muhendislik/bolumler/end%C3%BCstr/Pages/Default.aspx"
+            "url": "https://endustri.munzur.edu.tr/"
           },
           {
             "title": "Makina Mühendisliği",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/muhendislik/bolumler/makine/Pages/Default.aspx"
+            "url": "https://makmuh.munzur.edu.tr/"
           }
-        ]
+        ],
+        "url": "https://muhendislik.munzur.edu.tr/"
       },
       {
         "title": "Sağlık Bilimleri Fakültesi",
         "children": [
           {
             "title": "Çocuk Gelişimi",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/saglik/bolumler/cocuk/Pages/Default.aspx"
+            "url": "https://cocukgelisimi.munzur.edu.tr/"
           },
           {
             "title": "Hemşirelik",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/saglik/bolumler/hemsirelik/Pages/Default.aspx"
+            "url": "https://hemsirelik.munzur.edu.tr/"
           },
           {
             "title": "Ebelik",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/saglik/bolumler/ebelik/Pages/Default.aspx"
+            "url": "https://ebelik.munzur.edu.tr/"
           },
           {
             "title": "Beslenme ve Diyetetik",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/saglik/bolumler/BESLENME/Pages/Default.aspx"
+            "url": "https://beslenme.munzur.edu.tr/"
           },
           {
             "title": "Acil Yardım ve Afet Yönetimi",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/saglik/bolumler/acilafet/Pages/Default.aspx"
+            "url": "https://ayay.munzur.edu.tr/"
           },
           {
             "title": "Fizyoterapi ve Rehabilitasyon",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/saglik/bolumler/fizik/Pages/Default.aspx"
+            "url": "https://fizyoterapi.munzur.edu.tr/"
           },
           {
             "title": "Sosyal Hizmet",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/saglik/bolumler/sosyalhizmet/Pages/Default.aspx"
+            "url": "https://sosyalhizmet.munzur.edu.tr/"
           }
-        ]
+        ],
+        "url": "https://saglik.munzur.edu.tr/"
       },
       {
         "title": "Spor Bilimleri Fakültesi",
         "children": [
           {
             "title": "Antrenörlük Eğitimi",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/spor_bilimleri/bolumler/antrenorluk/Pages/Default.aspx"
+            "url": "https://antrenorluk.munzur.edu.tr/"
           },
           {
             "title": "Beden Eğitimi ve Spor",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/spor_bilimleri/bolumler/beden_egitimi/Pages/Default.aspx"
+            "url": "https://besyo.munzur.edu.tr/"
           },
           {
             "title": "Rekreasyon",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/spor_bilimleri/bolumler/rekreasyon/Pages/Default.aspx"
+            "url": "https://rekreasyon.munzur.edu.tr/"
           },
           {
             "title": "Spor Yöneticiliği",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/spor_bilimleri/bolumler/yoneticilik/Pages/Default.aspx"
+            "url": "https://sporyon.munzur.edu.tr/"
           }
-        ]
+        ],
+        "url": "https://spor.munzur.edu.tr/"
       },
       {
         "title": "Su Ürünleri Fakültesi",
         "children": [
           {
             "title": "Temel Bilimler",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/su/bolumler/temel/Pages/Default.aspx"
+            "url": "https://sutemel.munzur.edu.tr/"
           },
           {
             "title": "Avlama ve İşleme Teknolojisi",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/su/bolumler/avlama/Pages/Default.aspx"
+            "url": "https://ait.munzur.edu.tr/"
           },
           {
             "title": "Su Ürünleri Yetiştiriciliği",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/fakulteler/su/bolumler/yetistiricilik/Pages/Default.aspx"
+            "url": "https://suyet.munzur.edu.tr/"
           }
-        ]
+        ],
+        "url": "https://sufak.munzur.edu.tr/"
       }
     ]
   },
@@ -280,176 +395,180 @@
         "children": [
           {
             "title": "Hukuk",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/adalet/Pages/Default.aspx"
+            "url": "https://tmyohukuk.munzur.edu.tr/"
           },
           {
             "title": "Otel, Lokanta ve İkram Hizmetleri",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/ascilik/Pages/Default.aspx"
+            "url": "https://tmyooli.munzur.edu.tr/"
           },
           {
             "title": "Bilgisayar Teknolojileri",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/bilgisayarTekno/Pages/Default.aspx"
+            "url": "https://tmyobil.munzur.edu.tr/"
           },
           {
             "title": "Büro Hizmetleri ve Sekreterlik",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/buroHiz/Pages/Default.aspx"
+            "url": "https://tmyoburo.munzur.edu.tr/"
           },
           {
             "title": "Çocuk Bakımı ve Gençlik Hizmetleri",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/cocukBak%C4%B1m%C4%B1/Pages/Default.aspx"
+            "url": "https://tmyococuk.munzur.edu.tr/"
           },
           {
             "title": "Elektrik ve Enerji",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/enerji/Pages/Default.aspx"
+            "url": "https://tmyoelektrik.munzur.edu.tr/"
           },
           {
             "title": "Sağlık Bakım Hizmetleri",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/evdebkm/Pages/Default.aspx"
+            "url": "https://tmyosaglik.munzur.edu.tr/"
           },
           {
             "title": "Gıda İşleme",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/g%C4%B1da%C4%B0sleme/Pages/Default.aspx"
+            "url": "https://tmyogida.munzur.edu.tr/"
           },
           {
             "title": "Mimarlık ve Şehir Planlama",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/sehirPlanlama/Pages/Default.aspx"
+            "url": "https://tmyomimseh.munzur.edu.tr/"
           },
           {
             "title": "İnşaat",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/insaatBolum/Pages/Default.aspx"
+            "url": "https://tmyoinsaat.munzur.edu.tr/"
           },
           {
             "title": "Yönetim ve Organizasyon",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/yyonetimler/Pages/Default.aspx"
+            "url": "https://tmyoyonorg.munzur.edu.tr/"
           },
           {
             "title": "Kimya ve Kimyasal İşleme Teknolojileri",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/kimya/Pages/Default.aspx"
+            "url": "https://tmyokimya.munzur.edu.tr/"
           },
           {
             "title": "Finans, Bankacılık ve Sigortacılık",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/finans/Pages/Default.aspx"
+            "url": "https://tmyofinans.munzur.edu.tr/"
           },
           {
             "title": "Makine ve Metal Teknolojileri",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/makine/Pages/Default.aspx"
+            "url": "https://tmyomakine.munzur.edu.tr/"
           },
           {
             "title": "Tasarım",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/tasar%C4%B1m/Pages/Default.aspx"
+            "url": "https://tmyotasarim.munzur.edu.tr/"
           },
           {
             "title": "Muhasebe ve Vergi",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/muhasebeVergi/Pages/Default.aspx"
+            "url": "https://tmyomuhasebe.munzur.edu.tr/"
           },
           {
             "title": "Bitkisel ve Hayvansal Üretim",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/bitkisel/Pages/Default.aspx"
+            "url": "https://tmyobhu.munzur.edu.tr/"
           },
           {
             "title": "Saç ve Güzellik Hizmetleri",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/sacGuzellik/Pages/Default.aspx"
+            "url": "https://tmyosac.munzur.edu.tr/"
           },
           {
             "title": "Sosyal Hizmet ve Danışmanlık",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/sosyalhizmetler/Pages/Default.aspx"
+            "url": "https://tmyosh.munzur.edu.tr/"
           },
           {
             "title": "Tıbbi Hizmetler ve Teknikler",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/tibbi/Pages/Default.aspx"
+            "url": "https://tmyotiht.munzur.edu.tr/"
           },
           {
             "title": "Yabancı Diller ve Kültürler",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/tmyo/bolumler/yabanc%C4%B1Kultur/Pages/Default.aspx"
+            "url": "https://tmyoydk.munzur.edu.tr/"
           }
-        ]
+        ],
+        "url": "https://tmyo.munzur.edu.tr/"
       },
       {
         "title": "Çemişgezek Meslek Yüksekokulu",
         "children": [
           {
             "title": "Bilgisayar Teknolojileri",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/cmyo/bolumler/bilgisayarTekno/Pages/Default.aspx"
+            "url": "https://cmyobil.munzur.edu.tr/"
           },
           {
             "title": "Finans Bankacılık ve Sigortacılık",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/cmyo/bolumler/sigortac%C4%B1l%C4%B1k/Pages/Default.aspx"
+            "url": "https://cmyofinans.munzur.edu.tr/"
           },
           {
             "title": "Büro Hizmetleri ve Sekreterlik",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/cmyo/bolumler/buro/Pages/Default.aspx"
+            "url": "https://cmyoburo.munzur.edu.tr/"
           },
           {
             "title": "Çocuk Bakımı ve Gençlik Hizmetleri",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/cmyo/bolumler/cocuk/Pages/Default.aspx"
+            "url": "https://cmyococuk.munzur.edu.tr/"
           },
           {
             "title": "İnşaat",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/cmyo/bolumler/%C4%B0nsaatTekno/Pages/Default.aspx"
+            "url": "https://cmyoinsaat.munzur.edu.tr/"
           },
           {
             "title": "Mülkiyet Koruma ve Güvenlik",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/cmyo/bolumler/guvenlik/Pages/Default.aspx"
+            "url": "https://cmyomulkiyet.munzur.edu.tr/"
           }
-        ]
+        ],
+        "url": "https://cmyo.munzur.edu.tr/"
       },
       {
         "title": "Pertek Sakine Genç Meslek Yüksekokulu",
         "children": [
           {
             "title": "Mimarlık ve Şehir Planlama",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/pertek/bolumler/mimarl%C4%B1k/Pages/Default.aspx"
+            "url": "https://pmyomimseh.munzur.edu.tr/"
           },
           {
             "title": "Veterinerlik",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/pertek/bolumler/lvsaglik/Pages/Default.aspx"
+            "url": "https://pmyoveterinerlik.munzur.edu.tr/"
           },
           {
             "title": "Otel, Lokanta ve İkram Hizmetleri",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/pertek/bolumler/turizm/Pages/Default.aspx"
+            "url": "https://pmyooli.munzur.edu.tr/"
           },
           {
             "title": "Yabancı Diller ve Kültürler",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/pertek/bolumler/yabanc%C4%B1/Pages/Default.aspx"
+            "url": "https://pmyoydk.munzur.edu.tr/"
           },
           {
             "title": "Finans, Bankacılık ve Sigortacılık",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/pertek/bolumler/finans/Pages/Default.aspx"
+            "url": "https://pmyofinans.munzur.edu.tr/"
           },
           {
             "title": "Yönetim ve Organizasyon",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/pertek/bolumler/yyonetimler/Pages/Default.aspx"
+            "url": "https://pmyoyonorg.munzur.edu.tr/"
           },
           {
             "title": "Tıbbi Hizmetler ve Teknikler",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/pertek/bolumler/thizmetler/Pages/Default.aspx"
+            "url": "https://pmyotht.munzur.edu.tr/"
           },
           {
             "title": "Motorlu Araçlar ve Ulaştırma Teknolojileri",
-            "url": "https://www.munzur.edu.tr/birimler/akademik/myo/pertek/bolumler/maut/Pages/Default.aspx"
+            "url": "https://pmyoulasim.munzur.edu.tr/"
           }
-        ]
+        ],
+        "url": "https://pmyo.munzur.edu.tr/"
       },
       {
         "title": "Sağlık Hizmetleri Meslek Yüksekokulu",
         "children": [
           {
             "title": "İlk ve Acil Yardım",
-            "url": "https://munzur.edu.tr"
+            "url": null
           },
           {
             "title": "Tıbbi Dokümantasyon ve Sekreterlik",
-            "url": "https://munzur.edu.tr"
+            "url": null
           },
           {
             "title": "Tıbbi Laboratuvar Teknikleri",
-            "url": "https://munzur.edu.tr"
+            "url": null
           },
           {
             "title": "Yaşlı Bakımı",
-            "url": "https://munzur.edu.tr"
+            "url": null
           }
-        ]
+        ],
+        "url": null
       }
     ]
   },
@@ -458,35 +577,35 @@
     "items": [
       {
         "title": "Atatürk İlkeleri ve İnkılap Tarihi Bölümü",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/rbb/ataturk/Pages/Default.aspx"
+        "url": "https://aiit.munzur.edu.tr/"
       },
       {
         "title": "Beden Eğitimi ve Spor Bölümü",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/rbb/beden/Pages/Default.aspx"
+        "url": "https://rbesyo.munzur.edu.tr/"
       },
       {
         "title": "Enformatik Bölümü",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/rbb/enformatik/Pages/Default.aspx"
+        "url": "https://enformatik.munzur.edu.tr/"
       },
       {
         "title": "Güzel Sanatlar Bölümü",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/rbb/guzel/Pages/Default.aspx"
+        "url": "https://rgsb.munzur.edu.tr/"
       },
       {
         "title": "Türk Dili Bölümü",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/rbb/turk/Pages/Default.aspx"
+        "url": "https://rturkdili.munzur.edu.tr/"
       },
       {
         "title": "Yabancı Diller Bölümü",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/rbb/yabanci/Pages/Default.aspx"
+        "url": "https://rydb.munzur.edu.tr/"
       },
       {
         "title": "Çeviri ve Redaksiyon Birimi Koordinatörlüğü",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/rbb/yabanci/ceviri/Pages/Default.aspx"
+        "url": "https://ceviri.munzur.edu.tr/"
       },
       {
         "title": "Afet ve Acil Durum Arama Kurtarma Birimi (MUAK)",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/rbb/muak/Pages/default.aspx"
+        "url": "https://afet.munzur.edu.tr/"
       }
     ]
   },
@@ -495,56 +614,55 @@
     "items": [
       {
         "title": "MUTTO UYGAR",
-        "url": "https://www.munzur.edu.tr/birimler/idari/tto/Pages/Default.aspx"
+        "url": "https://tto.munzur.edu.tr/"
       },
       {
         "title": "Nadir Toprak Elementleri Uygulama ve Araştırma Merkezi",
-        "url": "https://www.munzur.edu.tr/birimler/idari/munteam/Pages/munteam.aspx"
+        "url": "https://munteam.munzur.edu.tr/"
       },
-      
       {
         "title": "Uzaktan Eğitim Uygulama ve Araştırma Merkezi",
-        "url": "https://www.munzur.edu.tr/birimler/idari/uzem/Pages/Default.aspx"
+        "url": "https://uzem.munzur.edu.tr/"
       },
       {
         "title": "Türkçe Öğretimi Uygulama ve Araştırma Merkezi (TÖMER)",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/ar-mer/tomer/Pages/Default.aspx"
+        "url": "https://tomer.munzur.edu.tr/"
       },
       {
         "title": "Alevilik Uyg. ve Arş. Merkezi",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/armer/alevilik/Pages/Default.aspx"
+        "url": "https://alevilik.munzur.edu.tr/"
       },
       {
         "title": "İnsani ve Sosyal Sorunlar Uyg. ve Arş. Merkezi",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/armer/insan/Pages/Default.aspx"
+        "url": "https://sosyalsorunlar.munzur.edu.tr/"
       },
       {
         "title": "Deney Hayvanları Uyg. ve Arş. Merkezi",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/armer/deney/Pages/Default.aspx"
+        "url": "https://deneyuam.munzur.edu.tr/"
       },
       {
         "title": "Kadın ve Aile Çalışmaları Uyg. ve Arş. M.",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/ar-mer/kadin/Pages/Default.aspx"
+        "url": "https://kadincuam.munzur.edu.tr/"
       },
       {
         "title": "Küçükbaş Hayvancılık Eğt. Uyg. ve Arş. M.",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/armer/kucuk/Pages/Default.aspx"
+        "url": "https://kucukbasuam.munzur.edu.tr/"
       },
       {
         "title": "Su Ürünleri Uyg. ve Arş. M.",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/armer/su/Pages/Default.aspx"
+        "url": "https://suuam.munzur.edu.tr/"
       },
       {
         "title": "Sürekli Eğt. Uyg. ve Arş. M.",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/armer/tusem/Pages/Default.aspx"
+        "url": "https://sem.munzur.edu.tr/"
       },
       {
         "title": "Ölçme ve Değerlendirme Uyg. ve Arş. M.",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/armer/olcme/Pages/Default.aspx"
+        "url": "https://odem.munzur.edu.tr/"
       },
       {
         "title": "Kariyer Planlama Uyg. ve Arş. M.",
-        "url": "https://www.munzur.edu.tr/birimler/akademik/ar-mer/kariyer/Pages/Default.aspx"
+        "url": "https://kariyer.munzur.edu.tr/"
       }
     ]
   }
