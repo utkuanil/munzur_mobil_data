@@ -46,6 +46,11 @@ jobs:
           python scripts/audit_program_documents.py scan_output --out scan_output/document_content_audit.csv --summary-out scan_output/document_content_summary.json
           printf '\\n### Document content audit (manual review required)\\n\\n' >> "$GITHUB_STEP_SUMMARY"
           cat scan_output/document_content_summary.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Prepare content-screened V3 candidate
+        run: |
+          python scripts/prepare_program_review.py scan_output
+          printf '\\n### Content-screened V3 candidate\\n\\n' >> "$GITHUB_STEP_SUMMARY"
+          cat scan_output/publication_review.json >> "$GITHUB_STEP_SUMMARY"
       - name: Save review artifacts
         if: always()
         uses: actions/upload-artifact@v4
@@ -62,8 +67,7 @@ jobs:
         run: |
           python -c 'import json,sys; sys.exit(0 if json.load(open("scan_output/summary.json"))["eligibleForReviewPR"] else 1)' || { echo "Review PR skipped: pilot or insufficient scan coverage"; exit 0; }
           python -c 'import json,sys; a=json.load(open("scan_output/document_content_summary.json")); s=json.load(open("scan_output/summary.json")); sys.exit(0 if a["auditComplete"] and a["auditedDocuments"]==s["verifiedLinks"] and a["auditedDocuments"]>0 else 1)' || { echo "Review PR skipped: incomplete content audit or no candidates"; exit 0; }
-          cp scan_output/academic_programs.candidate.json data/academic_programs.json
-          if git diff --quiet -- data/academic_programs.json; then echo 'No changes'; exit 0; fi
+          python -c 'import json,sys; sys.exit(0 if json.load(open("scan_output/publication_review.json"))["screenedDocuments"]>0 else 1)' || { echo "Review PR skipped: no content-screened candidates"; exit 0; }
           branch="automation/academic-programs-${GITHUB_RUN_ID}"
           # Do not overwrite an existing human-reviewed branch.
           if [ -n "$(gh pr list --state open --base "$BASE_BRANCH" --json headRefName --jq '.[] | select(.headRefName | startswith("automation/academic-programs-")) | .headRefName')" ]; then
@@ -73,7 +77,9 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git switch -c "$branch"
-          git add data/academic_programs.json
+          cp scan_output/academic_programs_v3.candidate.json data/academic_programs_v3.json
+          git add data/academic_programs_v3.json
+          if git diff --cached --quiet -- data/academic_programs_v3.json; then echo 'No changes'; exit 0; fi
           git commit -m 'Propose current academic program links'
           git push origin "HEAD:refs/heads/$branch"
-          gh pr create --base "$BASE_BRANCH" --head "$branch" --title 'Review academic program updates' --body "Automated candidate only; NOT approved for publication. Read document_content_audit.csv and document_content_summary.json in the run artifact. Resolve every review_required row, check department and missing/removed links, and check compatibility with deployed apps before merging. Report: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}."
+          gh pr create --base "$BASE_BRANCH" --head "$branch" --title 'Review academic program updates' --body "Content-screened V3 candidate only; NOT approved for publication. Legacy academic_programs.json is unchanged. Read publication_review.json and document_content_audit.csv in the run artifact. Check department and missing/removed links before merging. Review-required documents are excluded. Report: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}."

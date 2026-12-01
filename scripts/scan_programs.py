@@ -316,7 +316,7 @@ def main():
     today=date.fromisoformat(args.today) if args.today else datetime.now(ZoneInfo('Europe/Istanbul')).date(); yr,term=period(today)
     out=Path(args.out); out.mkdir(parents=True,exist_ok=True)
     if args.snapshot: offline(args.snapshot,today,out); return
-    mapping=read_json('data/program_sources.json'); old=read_json('data/academic_programs.json'); bykey={key(x):x for x in mapping}
+    mapping=read_json('data/program_sources.json'); old=read_json('data/academic_programs_v3.json' if Path('data/academic_programs_v3.json').exists() else 'data/academic_programs.json'); bykey={key(x):x for x in mapping}
     if len(bykey)!=len(mapping) or len({key(x) for x in old})!=len(old) or set(bykey)!=set(map(key,old)): raise SystemExit('Mapping mismatch: update program_sources.json before scanning')
     active=[x for x in mapping if x['scanIncluded'] and x.get('departmentUrl') and allowed(x['departmentUrl'])]
     freq=Counter(urlsplit(x['departmentUrl']).hostname for x in active)
