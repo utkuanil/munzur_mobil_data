@@ -3,43 +3,109 @@
     {
       "title": "GENEL",
       "items": [
-        { "title": "Misyon-Vizyon", "url": "https://www.munzur.edu.tr/misyon-vizyon.aspx" },
-        { "title": "Yerleşkeler", "url": "https://www.munzur.edu.tr/yerleske.aspx" },
-        { "title": "Basında Munzur Üniversitesi", "url": "https://www.munzur.edu.tr/basindabiz.aspx" },
-        { "title": "Bilgi Edinme", "url": "https://www.munzur.edu.tr/bilgiedinme.aspx" },
-        { "title": "Logo Kullanım Kılavuzu", "url": "https://www.munzur.edu.tr/lkk.aspx" },
-        { "title": "Tunceli", "url": "https://www.tunceli.gov.tr/" }
+        {
+          "title": "Misyon-Vizyon",
+          "url": "https://www.munzur.edu.tr/misyon-vizyon"
+        },
+        {
+          "title": "Yerleşkeler",
+          "url": null
+        },
+        {
+          "title": "Basında Munzur Üniversitesi",
+          "url": "https://www.munzur.edu.tr/basindabiz"
+        },
+        {
+          "title": "Bilgi Edinme",
+          "url": null
+        },
+        {
+          "title": "Logo Kullanım Kılavuzu",
+          "url": null
+        },
+        {
+          "title": "Tunceli",
+          "url": "https://www.tunceli.gov.tr/"
+        }
       ]
     },
     {
       "title": "YÖNETİM",
       "items": [
-        { "title": "Rektör", "url": "https://www.munzur.edu.tr/rektor.aspx" },
-        { "title": "Rektörümüzün Mesajı", "url": "https://www.munzur.edu.tr/rektorumuzunmesaji.aspx" },
-        { "title": "Rektör Yardımcıları", "url": "https://www.munzur.edu.tr/rektoryard.aspx" },
-        { "title": "Senato", "url": "https://www.munzur.edu.tr/senato.aspx" },
-        { "title": "Yönetim Kurulu", "url": "https://www.munzur.edu.tr/yonkur.aspx" },
-        { "title": "Genel Sekreterlik", "url": "https://www.munzur.edu.tr/birimler/idari/sekreter/Pages/Default.aspx" }
+        {
+          "title": "Rektör",
+          "url": "https://www.munzur.edu.tr/rektor"
+        },
+        {
+          "title": "Rektörümüzün Mesajı",
+          "url": "https://www.munzur.edu.tr/rektor-mesaji"
+        },
+        {
+          "title": "Rektör Yardımcıları",
+          "url": "https://www.munzur.edu.tr/rektor-yardimcilari"
+        },
+        {
+          "title": "Senato",
+          "url": "https://www.munzur.edu.tr/senato"
+        },
+        {
+          "title": "Yönetim Kurulu",
+          "url": "https://www.munzur.edu.tr/yonetim-kurulu"
+        },
+        {
+          "title": "Genel Sekreterlik",
+          "url": "https://genelsekreterlik.munzur.edu.tr/"
+        }
       ]
     },
     {
       "title": "ÖĞRENCİ",
       "items": [
-        { "title": "AKTS Kredi Sistemi", "url": "https://www.munzur.edu.tr/akts.aspx" },
-        { "title": "Sıkça Sorulan Sorular", "url": "https://www.munzur.edu.tr/sss.aspx" },
-        { "title": "Staj", "url": "https://www.munzur.edu.tr/staj.aspx" },
-        { "title": "Öğrenci Kulüpleri", "url": "https://www.munzur.edu.tr/birimler/idari/sks/Pages/kulupler.aspx" }
+        {
+          "title": "AKTS Kredi Sistemi",
+          "url": "https://www.munzur.edu.tr/akts-kredi-sistemi"
+        },
+        {
+          "title": "Sıkça Sorulan Sorular",
+          "url": "https://www.munzur.edu.tr/sikca-sorulan-sorular"
+        },
+        {
+          "title": "Staj",
+          "url": "https://www.munzur.edu.tr/staj"
+        },
+        {
+          "title": "Öğrenci Kulüpleri",
+          "url": "https://sks.munzur.edu.tr/kulupler"
+        }
       ]
     },
     {
       "title": "ARAŞTIRMA",
       "items": [
-        { "title": "MUNİBAP", "url": "https://bap.munzur.edu.tr/" },
-        { "title": "MUTTO UYGAR", "url": "https://www.munzur.edu.tr/birimler/idari/tto/Pages/Default.aspx" },
-        { "title": "Nadir Toprak Elementleri Uygulama ve Araştırma Merkezi", "url": "https://www.munzur.edu.tr/birimler/idari/munteam/Pages/munteam.aspx" },
-        { "title": "Stratejik Hammaddeler ve İleri Teknoloji Uygulamaları", "url": "https://www.munzur.edu.tr/birimler/idari/shitu/Pages/shitu.aspx" },
-        { "title": "Girişimsel Olmayan Araştırmalar Etik Kurulu", "url": "https://www.munzur.edu.tr/birimler/idari/etik/Pages/Default.aspx" },
-        { "title": "Hayvan Deneyleri Yerel Etik Kurulu", "url": "https://www.munzur.edu.tr/birimler/idari/muhadyek/Pages/Default.aspx" }
+        {
+          "title": "MUNİBAP",
+          "url": "https://bap.munzur.edu.tr/"
+        },
+        {
+          "title": "MUTTO UYGAR",
+          "url": "https://tto.munzur.edu.tr/"
+        },
+        {
+          "title": "Nadir Toprak Elementleri Uygulama ve Araştırma Merkezi",
+          "url": "https://munteam.munzur.edu.tr/"
+        },
+        {
+          "title": "Stratejik Hammaddeler ve İleri Teknoloji Uygulamaları",
+          "url": "https://ihtisaslasma.munzur.edu.tr/"
+        },
+        {
+          "title": "Girişimsel Olmayan Araştırmalar Etik Kurulu",
+          "url": "https://etikkurul.munzur.edu.tr/"
+        },
+        {
+          "title": "Hayvan Deneyleri Yerel Etik Kurulu",
+          "url": null
+        }
       ]
     }
   ]
