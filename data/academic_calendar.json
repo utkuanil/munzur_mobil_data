@@ -1,15 +1,15 @@
 {
-  "year": "2025-2026",
+  "year": "2026-2027",
   "scope": "Üniversitemize Bağlı Fakülteler, Meslek Yüksekokulları",
-  "academicCalendarUrl": "https://munzur.edu.tr/2025/Akademktakvim2526.pdf",
+  "academicCalendarUrl": "https://cdn.munzur.edu.tr/www/akademik-takvim-2026-2027.pdf",
   "events": [
     {
       "id": "fall_fee_payment",
       "term": "Güz",
-      "title": "Güz yarıyılı katkı payı ve II. Öğretim ücretleri ödeme dönemi",
+      "title": "Güz yarıyılı katkı payı ücretleri ödeme dönemi",
       "category": "payment",
-      "startDate": "2025-09-15",
-      "endDate": "2025-09-22",
+      "startDate": "2026-09-15",
+      "endDate": "2026-09-21",
       "allDay": true
     },
     {
@@ -17,8 +17,8 @@
       "term": "Güz",
       "title": "Ders kayıtları",
       "category": "registration",
-      "startDate": "2025-09-15",
-      "endDate": "2025-09-22",
+      "startDate": "2026-09-15",
+      "endDate": "2026-09-21",
       "allDay": true
     },
     {
@@ -26,8 +26,8 @@
       "term": "Güz",
       "title": "Derslerin başlaması",
       "category": "semester_start",
-      "startDate": "2025-09-22",
-      "endDate": "2025-09-22",
+      "startDate": "2026-09-21",
+      "endDate": "2026-09-21",
       "allDay": true
     },
     {
@@ -35,8 +35,8 @@
       "term": "Güz",
       "title": "Danışmanların ders kayıtlarını onaylaması",
       "category": "approval",
-      "startDate": "2025-09-15",
-      "endDate": "2025-09-24",
+      "startDate": "2026-09-15",
+      "endDate": "2026-09-23",
       "allDay": true
     },
     {
@@ -44,8 +44,8 @@
       "term": "Güz",
       "title": "Ders ekle-sil",
       "category": "add_drop",
-      "startDate": "2025-09-25",
-      "endDate": "2025-09-30",
+      "startDate": "2026-09-24",
+      "endDate": "2026-09-30",
       "allDay": true
     },
     {
@@ -53,8 +53,8 @@
       "term": "Güz",
       "title": "Güz Yarıyılı Sonu",
       "category": "semester_end",
-      "startDate": "2025-12-30",
-      "endDate": "2025-12-30",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
       "allDay": true
     },
     {
@@ -62,8 +62,8 @@
       "term": "Güz",
       "title": "Genel Sınavlar",
       "category": "final_exam",
-      "startDate": "2026-01-02",
-      "endDate": "2026-01-11",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-15",
       "allDay": true
     },
     {
@@ -71,8 +71,8 @@
       "term": "Güz",
       "title": "Bütünleme Sınavı",
       "category": "makeup_exam",
-      "startDate": "2026-01-15",
-      "endDate": "2026-01-23",
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-24",
       "allDay": true
     },
     {
@@ -80,17 +80,17 @@
       "term": "Güz",
       "title": "Mezuniyet Sınavı",
       "category": "graduation_exam",
-      "startDate": "2026-01-27",
-      "endDate": "2026-01-28",
+      "startDate": "2027-01-27",
+      "endDate": "2027-01-28",
       "allDay": true
     },
     {
       "id": "spring_fee_payment",
       "term": "Bahar",
-      "title": "Bahar yarıyılı katkı payı ve II. Öğretim ücretleri ödeme dönemi",
+      "title": "Bahar yarıyılı katkı payı ücretleri ödeme dönemi",
       "category": "payment",
-      "startDate": "2026-02-03",
-      "endDate": "2026-02-09",
+      "startDate": "2027-02-03",
+      "endDate": "2027-02-08",
       "allDay": true
     },
     {
@@ -98,8 +98,8 @@
       "term": "Bahar",
       "title": "Ders kayıtları",
       "category": "registration",
-      "startDate": "2026-02-03",
-      "endDate": "2026-02-09",
+      "startDate": "2027-02-03",
+      "endDate": "2027-02-08",
       "allDay": true
     },
     {
@@ -107,8 +107,8 @@
       "term": "Bahar",
       "title": "Derslerin başlaması",
       "category": "semester_start",
-      "startDate": "2026-02-09",
-      "endDate": "2026-02-09",
+      "startDate": "2027-02-08",
+      "endDate": "2027-02-08",
       "allDay": true
     },
     {
@@ -116,8 +116,8 @@
       "term": "Bahar",
       "title": "Danışmanların ders kayıtlarını onaylaması",
       "category": "approval",
-      "startDate": "2026-02-03",
-      "endDate": "2026-02-10",
+      "startDate": "2027-02-03",
+      "endDate": "2027-02-09",
       "allDay": true
     },
     {
@@ -125,8 +125,8 @@
       "term": "Bahar",
       "title": "Ders ekle-sil",
       "category": "add_drop",
-      "startDate": "2026-02-11",
-      "endDate": "2026-02-17",
+      "startDate": "2027-02-10",
+      "endDate": "2027-02-15",
       "allDay": true
     },
     {
@@ -134,8 +134,8 @@
       "term": "Bahar",
       "title": "Bahar Yarıyılı Sonu",
       "category": "semester_end",
-      "startDate": "2026-05-22",
-      "endDate": "2026-05-22",
+      "startDate": "2027-05-28",
+      "endDate": "2027-05-28",
       "allDay": true
     },
     {
@@ -143,8 +143,8 @@
       "term": "Bahar",
       "title": "Genel Sınavlar",
       "category": "final_exam",
-      "startDate": "2026-06-01",
-      "endDate": "2026-06-11",
+      "startDate": "2027-05-31",
+      "endDate": "2027-06-11",
       "allDay": true
     },
     {
@@ -152,8 +152,8 @@
       "term": "Bahar",
       "title": "Bütünleme Sınavı",
       "category": "makeup_exam",
-      "startDate": "2026-06-15",
-      "endDate": "2026-06-21",
+      "startDate": "2027-06-14",
+      "endDate": "2027-06-20",
       "allDay": true
     },
     {
@@ -161,8 +161,8 @@
       "term": "Bahar",
       "title": "Mezuniyet Sınavı",
       "category": "graduation_exam",
-      "startDate": "2026-06-24",
-      "endDate": "2026-06-25",
+      "startDate": "2027-06-23",
+      "endDate": "2027-06-24",
       "allDay": true
     }
   ],
@@ -171,16 +171,16 @@
       "id": "victory_day",
       "title": "Zafer Bayramı",
       "category": "official_holiday",
-      "startDate": "2025-08-30",
-      "endDate": "2025-08-30",
+      "startDate": "2026-08-30",
+      "endDate": "2026-08-30",
       "allDay": true
     },
     {
       "id": "republic_day",
       "title": "Cumhuriyet Bayramı",
       "category": "official_holiday",
-      "startDate": "2025-10-28",
-      "endDate": "2025-10-29",
+      "startDate": "2026-10-28",
+      "endDate": "2026-10-29",
       "allDay": true,
       "note": "28 Ekim yarım gün"
     },
@@ -188,58 +188,58 @@
       "id": "new_year",
       "title": "Yılbaşı Tatili",
       "category": "official_holiday",
-      "startDate": "2026-01-01",
-      "endDate": "2026-01-01",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
       "allDay": true
     },
     {
       "id": "ramadan_feast",
       "title": "Ramazan Bayramı",
       "category": "religious_holiday",
-      "startDate": "2026-03-19",
-      "endDate": "2026-03-22",
+      "startDate": "2027-03-08",
+      "endDate": "2027-03-11",
       "allDay": true,
-      "note": "19 Mart yarım gün"
+      "note": "8 Mart yarım gün"
     },
     {
       "id": "national_sovereignty_day",
       "title": "Ulusal Egemenlik ve Çocuk Bayramı",
       "category": "official_holiday",
-      "startDate": "2026-04-23",
-      "endDate": "2026-04-23",
+      "startDate": "2027-04-23",
+      "endDate": "2027-04-23",
       "allDay": true
     },
     {
       "id": "labour_day",
       "title": "Emek ve Dayanışma Günü",
       "category": "official_holiday",
-      "startDate": "2026-05-01",
-      "endDate": "2026-05-01",
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
       "allDay": true
     },
     {
       "id": "youth_sports_day",
       "title": "Atatürk'ü Anma Gençlik ve Spor Bayramı",
       "category": "official_holiday",
-      "startDate": "2026-05-19",
-      "endDate": "2026-05-19",
+      "startDate": "2027-05-19",
+      "endDate": "2027-05-19",
       "allDay": true
     },
     {
       "id": "eid_al_adha",
       "title": "Kurban Bayramı",
       "category": "religious_holiday",
-      "startDate": "2026-05-26",
-      "endDate": "2026-05-30",
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-19",
       "allDay": true,
-      "note": "26 Mayıs yarım gün"
+      "note": "15 Mayıs yarım gün"
     },
     {
       "id": "democracy_day",
       "title": "Demokrasi ve Milli Birlik Günü",
       "category": "official_holiday",
-      "startDate": "2026-07-15",
-      "endDate": "2026-07-15",
+      "startDate": "2027-07-15",
+      "endDate": "2027-07-15",
       "allDay": true
     }
   ],
@@ -247,18 +247,18 @@
     {
       "id": "fall_missed_courses_compensation",
       "title": "Güz Dönemi resmi tatillerde yapılamayan dersler",
-      "startDate": "2025-12-29",
-      "endDate": "2025-12-30",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-29",
       "category": "makeup_course",
-      "note": "2025-2026 Güz Dönemi resmi tatillerde yapılamayan dersler bu tarihler arasında yapılacaktır."
+      "note": "2026-2027 Güz Dönemi resmi tatillerde yapılamayan dersler bu tarihler arasında yapılacaktır."
     },
     {
       "id": "spring_missed_courses_compensation",
       "title": "Bahar Dönemi resmi tatillerde yapılamayan dersler",
-      "startDate": "2026-05-18",
-      "endDate": "2026-05-22",
+      "startDate": "2027-05-24",
+      "endDate": "2027-05-28",
       "category": "makeup_course",
-      "note": "2025-2026 Bahar Dönemi resmi tatillerde yapılamayan dersler bu tarihler arasında yapılacaktır."
+      "note": "2026-2027 Bahar Dönemi resmi tatillerde yapılamayan dersler bu tarihler arasında yapılacaktır."
     },
     {
       "id": "unlisted_exam_and_internship_notice",

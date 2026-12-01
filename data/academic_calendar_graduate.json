@@ -1,0 +1,308 @@
+{
+  "year": "2026-2027",
+  "scope": "Lisansüstü Eğitim Enstitüsü",
+  "academicCalendarUrl": "https://cdn.munzur.edu.tr/www/akademik-takvim-2026-2027.pdf",
+  "events": [
+    {
+      "id": "graduate_fall_fee_payment",
+      "term": "Güz",
+      "title": "Katkı Payı/Öğrenim ve Tezsiz Yüksek Lisans Harç Ücreti Ödeme İşlemleri",
+      "category": "payment",
+      "startDate": "2026-07-27",
+      "endDate": "2026-09-21",
+      "allDay": true
+    },
+    {
+      "id": "graduate_fall_course_registration",
+      "term": "Güz",
+      "title": "Ders Kayıt İşlemleri",
+      "category": "registration",
+      "startDate": "2026-09-07",
+      "endDate": "2026-09-21",
+      "allDay": true
+    },
+    {
+      "id": "graduate_fall_advisor_approval",
+      "term": "Güz",
+      "title": "Danışmanların Ders Kayıtlarını Onaylama İşlemleri",
+      "category": "approval",
+      "startDate": "2026-09-07",
+      "endDate": "2026-10-05",
+      "allDay": true
+    },
+    {
+      "id": "graduate_fall_add_drop",
+      "term": "Güz",
+      "title": "Ders Kayıtları Güncelleme (Ders Ekle-Sil) İşlemleri",
+      "category": "add_drop",
+      "startDate": "2026-09-22",
+      "endDate": "2026-10-05",
+      "allDay": true
+    },
+    {
+      "id": "graduate_fall_classes",
+      "term": "Güz",
+      "title": "Derslerin Başlangıç ve Bitiş Tarihi",
+      "category": "semester",
+      "startDate": "2026-09-21",
+      "endDate": "2026-12-29",
+      "allDay": true
+    },
+    {
+      "id": "graduate_fall_final_exams",
+      "term": "Güz",
+      "title": "Genel Sınavlar (Final)",
+      "category": "final_exam",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-15",
+      "allDay": true
+    },
+    {
+      "id": "graduate_fall_qualification_exams",
+      "term": "Güz",
+      "title": "Yeterlik Sınavları",
+      "category": "qualification_exam",
+      "startDate": "2026-09-21",
+      "endDate": "2026-12-21",
+      "allDay": true
+    },
+    {
+      "id": "graduate_fall_seminar_deadline",
+      "term": "Güz",
+      "title": "Seminer/Dönem Projesi Sunumu Sınavlarının Yapılması için Son Tarih",
+      "category": "seminar_deadline",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "allDay": true,
+      "note": "PDF’nin görünür tablosunda yalnızca bitiş tarihi belirtilmiştir; tek günlük son tarih olarak gösterilir."
+    },
+    {
+      "id": "graduate_fall_thesis_defense_deadline",
+      "term": "Güz",
+      "title": "Tez Savunma Sınavlarının Yapılması için Son Tarih",
+      "category": "thesis_defense_deadline",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-08",
+      "allDay": true,
+      "note": "PDF’nin görünür tablosunda yalnızca bitiş tarihi belirtilmiştir; tek günlük son tarih olarak gösterilir."
+    },
+    {
+      "id": "graduate_fall_seminar_submission",
+      "term": "Güz",
+      "title": "Seminer/Dönem Projesi Çalışmalarının Enstitüye Teslimi",
+      "category": "submission",
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-29",
+      "allDay": true,
+      "note": "PDF’nin görünür tablosunda yalnızca bitiş tarihi belirtilmiştir; tek günlük son tarih olarak gösterilir."
+    },
+    {
+      "id": "graduate_fall_thesis_submission",
+      "term": "Güz",
+      "title": "Tez Kitapçıklarının Enstitüye Teslimi",
+      "category": "submission",
+      "startDate": "2027-02-08",
+      "endDate": "2027-02-08",
+      "allDay": true,
+      "note": "PDF’nin görünür tablosunda yalnızca bitiş tarihi belirtilmiştir; tek günlük son tarih olarak gösterilir."
+    },
+    {
+      "id": "graduate_spring_fee_payment",
+      "term": "Bahar",
+      "title": "Katkı Payı/Öğrenim ve Tezsiz Yüksek Lisans Harç Ücreti Ödeme İşlemleri",
+      "category": "payment",
+      "startDate": "2026-12-21",
+      "endDate": "2027-02-08",
+      "allDay": true
+    },
+    {
+      "id": "graduate_spring_course_registration",
+      "term": "Bahar",
+      "title": "Ders Kayıt İşlemleri",
+      "category": "registration",
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-08",
+      "allDay": true
+    },
+    {
+      "id": "graduate_spring_advisor_approval",
+      "term": "Bahar",
+      "title": "Danışmanların Ders Kayıtlarını Onaylama İşlemleri",
+      "category": "approval",
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-23",
+      "allDay": true
+    },
+    {
+      "id": "graduate_spring_add_drop",
+      "term": "Bahar",
+      "title": "Ders Kayıtları Güncelleme (Ders Ekle-Sil) İşlemleri",
+      "category": "add_drop",
+      "startDate": "2027-02-09",
+      "endDate": "2027-02-23",
+      "allDay": true
+    },
+    {
+      "id": "graduate_spring_classes",
+      "term": "Bahar",
+      "title": "Derslerin Başlangıç ve Bitiş Tarihi",
+      "category": "semester",
+      "startDate": "2027-02-08",
+      "endDate": "2027-05-28",
+      "allDay": true
+    },
+    {
+      "id": "graduate_spring_final_exams",
+      "term": "Bahar",
+      "title": "Genel Sınavlar (Final)",
+      "category": "final_exam",
+      "startDate": "2027-05-31",
+      "endDate": "2027-06-11",
+      "allDay": true
+    },
+    {
+      "id": "graduate_spring_qualification_exams",
+      "term": "Bahar",
+      "title": "Yeterlik Sınavları",
+      "category": "qualification_exam",
+      "startDate": "2027-02-08",
+      "endDate": "2027-05-07",
+      "allDay": true
+    },
+    {
+      "id": "graduate_spring_seminar_deadline",
+      "term": "Bahar",
+      "title": "Seminer/Dönem Projesi Sunumu Sınavlarının Yapılması için Son Tarih",
+      "category": "seminar_deadline",
+      "startDate": "2027-05-28",
+      "endDate": "2027-05-28",
+      "allDay": true,
+      "note": "PDF’nin görünür tablosunda yalnızca bitiş tarihi belirtilmiştir; tek günlük son tarih olarak gösterilir."
+    },
+    {
+      "id": "graduate_spring_thesis_defense_deadline",
+      "term": "Bahar",
+      "title": "Tez Savunma Sınavlarının Yapılması için Son Tarih",
+      "category": "thesis_defense_deadline",
+      "startDate": "2027-06-04",
+      "endDate": "2027-06-04",
+      "allDay": true,
+      "note": "PDF’nin görünür tablosunda yalnızca bitiş tarihi belirtilmiştir; tek günlük son tarih olarak gösterilir."
+    },
+    {
+      "id": "graduate_spring_seminar_submission",
+      "term": "Bahar",
+      "title": "Seminer/Dönem Projesi Çalışmalarının Enstitüye Teslimi",
+      "category": "submission",
+      "startDate": "2027-06-28",
+      "endDate": "2027-06-28",
+      "allDay": true,
+      "note": "PDF’nin görünür tablosunda yalnızca bitiş tarihi belirtilmiştir; tek günlük son tarih olarak gösterilir."
+    },
+    {
+      "id": "graduate_spring_thesis_submission",
+      "term": "Bahar",
+      "title": "Tez Kitapçıklarının Enstitüye Teslimi",
+      "category": "submission",
+      "startDate": "2027-07-05",
+      "endDate": "2027-07-05",
+      "allDay": true,
+      "note": "PDF’nin görünür tablosunda yalnızca bitiş tarihi belirtilmiştir; tek günlük son tarih olarak gösterilir."
+    }
+  ],
+  "holidays": [
+    {
+      "id": "victory_day",
+      "title": "Zafer Bayramı",
+      "category": "official_holiday",
+      "startDate": "2026-08-30",
+      "endDate": "2026-08-30",
+      "allDay": true
+    },
+    {
+      "id": "republic_day",
+      "title": "Cumhuriyet Bayramı",
+      "category": "official_holiday",
+      "startDate": "2026-10-28",
+      "endDate": "2026-10-29",
+      "allDay": true,
+      "note": "28 Ekim yarım gün"
+    },
+    {
+      "id": "new_year",
+      "title": "Yılbaşı Tatili",
+      "category": "official_holiday",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "allDay": true
+    },
+    {
+      "id": "ramadan_feast",
+      "title": "Ramazan Bayramı",
+      "category": "religious_holiday",
+      "startDate": "2027-03-08",
+      "endDate": "2027-03-11",
+      "allDay": true,
+      "note": "8 Mart yarım gün"
+    },
+    {
+      "id": "national_sovereignty_day",
+      "title": "Ulusal Egemenlik ve Çocuk Bayramı",
+      "category": "official_holiday",
+      "startDate": "2027-04-23",
+      "endDate": "2027-04-23",
+      "allDay": true
+    },
+    {
+      "id": "labour_day",
+      "title": "Emek ve Dayanışma Günü",
+      "category": "official_holiday",
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "allDay": true
+    },
+    {
+      "id": "youth_sports_day",
+      "title": "Atatürk'ü Anma Gençlik ve Spor Bayramı",
+      "category": "official_holiday",
+      "startDate": "2027-05-19",
+      "endDate": "2027-05-19",
+      "allDay": true
+    },
+    {
+      "id": "eid_al_adha",
+      "title": "Kurban Bayramı",
+      "category": "religious_holiday",
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-19",
+      "allDay": true,
+      "note": "15 Mayıs yarım gün"
+    },
+    {
+      "id": "democracy_day",
+      "title": "Demokrasi ve Milli Birlik Günü",
+      "category": "official_holiday",
+      "startDate": "2027-07-15",
+      "endDate": "2027-07-15",
+      "allDay": true
+    }
+  ],
+  "notes": [
+    {
+      "id": "fall_missed_courses_compensation",
+      "title": "Güz Dönemi resmi tatillerde yapılamayan dersler",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-29",
+      "category": "makeup_course",
+      "note": "2026-2027 Güz Dönemi resmi tatillerde yapılamayan dersler bu tarihler arasında yapılacaktır."
+    },
+    {
+      "id": "spring_missed_courses_compensation",
+      "title": "Bahar Dönemi resmi tatillerde yapılamayan dersler",
+      "startDate": "2027-05-24",
+      "endDate": "2027-05-28",
+      "category": "makeup_course",
+      "note": "2026-2027 Bahar Dönemi resmi tatillerde yapılamayan dersler bu tarihler arasında yapılacaktır."
+    }
+  ]
+}
