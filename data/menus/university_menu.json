@@ -74,18 +74,14 @@
           "url": "https://www.munzur.edu.tr/staj"
         },
         {
-          "title": "Öğrenci Kulüpleri",
+          "title": "Öğrenci Kulüpleri ve Toplulukları",
           "url": "https://sks.munzur.edu.tr/kulupler"
         }
       ]
     },
     {
-      "title": "ARAŞTIRMA",
+      "title": "ARAŞTIRMA MERKEZLERİ",
       "items": [
-        {
-          "title": "MUNİBAP",
-          "url": "https://bap.munzur.edu.tr/"
-        },
         {
           "title": "MUTTO UYGAR",
           "url": "https://tto.munzur.edu.tr/"
@@ -95,9 +91,67 @@
           "url": "https://munteam.munzur.edu.tr/"
         },
         {
+          "title": "Uzaktan Eğitim Uygulama ve Araştırma Merkezi",
+          "url": "https://uzem.munzur.edu.tr/"
+        },
+        {
+          "title": "Türkçe Öğretimi Uygulama ve Araştırma Merkezi (TÖMER)",
+          "url": "https://tomer.munzur.edu.tr/"
+        },
+        {
+          "title": "Alevilik Uygulama ve Araştırma Merkezi",
+          "url": "https://alevilik.munzur.edu.tr/"
+        },
+        {
+          "title": "İnsani ve Sosyal Sorunlar Uygulama ve Araştırma Merkezi",
+          "url": "https://sosyalsorunlar.munzur.edu.tr/"
+        },
+        {
+          "title": "Deney Hayvanları Uygulama ve Araştırma Merkezi",
+          "url": "https://deneyuam.munzur.edu.tr/"
+        },
+        {
+          "title": "Kadın ve Aile Çalışmaları Uygulama ve Araştırma Merkezi",
+          "url": "https://kadincuam.munzur.edu.tr/"
+        },
+        {
+          "title": "Küçükbaş Hayvancılık Eğitim Uygulama ve Araştırma Merkezi",
+          "url": "https://kucukbasuam.munzur.edu.tr/"
+        },
+        {
+          "title": "Su Ürünleri Uygulama ve Araştırma Merkezi",
+          "url": "https://suuam.munzur.edu.tr/"
+        },
+        {
+          "title": "Sürekli Eğitim Uygulama ve Araştırma Merkezi",
+          "url": "https://sem.munzur.edu.tr/"
+        },
+        {
+          "title": "Ölçme ve Değerlendirme Uygulama ve Araştırma Merkezi",
+          "url": "https://odem.munzur.edu.tr/"
+        },
+        {
+          "title": "Kariyer Planlama Uygulama ve Araştırma Merkezi",
+          "url": "https://kariyer.munzur.edu.tr/"
+        }
+      ]
+    },
+    {
+      "title": "ARAŞTIRMA VE PROJE DESTEKLERİ",
+      "items": [
+        {
+          "title": "MUNİBAP",
+          "url": "https://bap.munzur.edu.tr/"
+        },
+        {
           "title": "Stratejik Hammaddeler ve İleri Teknoloji Uygulamaları",
           "url": "https://ihtisaslasma.munzur.edu.tr/"
-        },
+        }
+      ]
+    },
+    {
+      "title": "ETİK KURULLAR",
+      "items": [
         {
           "title": "Girişimsel Olmayan Araştırmalar Etik Kurulu",
           "url": "https://etikkurul.munzur.edu.tr/"
