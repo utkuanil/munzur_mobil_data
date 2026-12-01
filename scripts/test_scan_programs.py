@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import patch
 from datetime import date
-from scan_programs import norm, kind, period, relevance, parse_date, cards, soup, candidate, pick, allowed, scan_host
+from scan_programs import norm, kind, period, relevance, parse_date, cards, soup, candidate, pick, allowed, scan_host, document_kind, restrict_program_scope
 
 TODAY=date(2026,12,1)
 class TestPrograms(unittest.TestCase):
@@ -53,4 +53,19 @@ class TestPrograms(unittest.TestCase):
         self.assertIsNotNone(pick(result['candidates'],'course')[0])
         self.assertIsNone(pick(result['candidates'],'final')[0])
         self.assertTrue(any(c['reason']=='cross_department_file_needs_review' for c in result['candidates']))
+    def test_mixed_form(self):
+        u='https://cdn.munzur.edu.tr/bilabd/media/form-42-lisansustu-sinav-vize-final-programi-formu.docx'
+        self.assertEqual(document_kind('2026-2027 Güz Dönemi Ara Sınav Programı','İndir',u),('midterm','conflicting_document_type'))
+        self.assertEqual(document_kind('Vize Programı','Final Programı','https://cdn.munzur.edu.tr/bilmuh/final.pdf'),('midterm','conflicting_document_type'))
+        self.assertIsNone(kind('Vize Final Programı'))
+    def test_scope(self):
+        c={'status':'verified','title':'2026-2027 Vize Programı','url':'https://cdn.munzur.edu.tr/a.pdf'}
+        self.assertEqual(restrict_program_scope(c,{'educationLevel':'Ön Lisans','department':'Hukuk'})['status'],'review')
+        self.assertEqual(restrict_program_scope(c,{'educationLevel':'Lisansüstü','department':'Kimya (YL-DR)'})['status'],'review')
+        self.assertEqual(restrict_program_scope(dict(c,title='2026 yılında kayıtlanan öğrenciler için Vize Programı'),{'educationLevel':'Lisans','department':'Gastronomi'})['status'],'review')
+        self.assertEqual(restrict_program_scope(c,{'educationLevel':'Lisans','department':'Bilgisayar Mühendisliği'})['status'],'verified')
+    def test_distinct_dates_do_not_resolve_scope(self):
+        c={'type':'midterm','status':'verified','url':'https://cdn.munzur.edu.tr/a.pdf','publicationDate':'2026-11-01'}
+        d=dict(c,url='https://cdn.munzur.edu.tr/b.pdf',publicationDate='2026-11-07')
+        self.assertEqual(pick([c,d],'midterm')[1],'ambiguous_multiple_documents')
 if __name__=='__main__': unittest.main()

@@ -38,8 +38,11 @@ def kind(s):
     if not any(x in t for x in ('program','cizelge','schedule')): return None
     if 'mazeret' in t: return 'excuse'
     if 'butunleme' in t: return 'makeup'
-    if any(x in t for x in ('final','genel sinav','yariyil sonu sinav','donem sonu sinav')): return 'final'
-    if any(x in t for x in ('vize','ara sinav','arasinav','midterm')): return 'midterm'
+    final = any(x in t for x in ('final','genel sinav','yariyil sonu sinav','donem sonu sinav'))
+    midterm = any(x in t for x in ('vize','ara sinav','arasinav','midterm'))
+    if final and midterm: return None
+    if final: return 'final'
+    if midterm: return 'midterm'
     if any(x in t for x in ('ders program','ders cizelge','haftalik ders','course schedule')): return 'course'
     return None
 
@@ -133,6 +136,39 @@ def candidate(u,title,published,source,kind_,today,scope='department'):
     if scope!='department' and state=='verified': state,reason='review','shared_or_parent_scope'
     return {'type':kind_,'title':title,'publicationDate':published.isoformat() if published else '', 'sourceUrl':source,'url':u,'status':state,'reason':reason,'scope':scope}
 
+
+def document_kind(title, label, url):
+    # The announcement title and link label are stronger evidence than filenames.
+    # A generic form can mention multiple exams; it is not a verified schedule.
+    a, b, c = kind(title), kind(label), kind(unquote(urlsplit(url).path))
+    filename = norm(PurePosixPath(unquote(urlsplit(url).path)).name)
+    mixed = ('final' in filename and any(x in filename for x in ('vize','ara sinav','arasinav','midterm')))
+    selected = a or b or c
+    if not selected: return None, ''
+    if mixed or len({x for x in (a,b,c) if x}) > 1:
+        return selected, 'conflicting_document_type'
+    if re.search(r'\bform\s*\d+\b', filename) and filename.endswith('formu docx'):
+        return selected, 'possible_blank_form'
+    return selected, ''
+
+def restrict_program_scope(c, row):
+    # Registration cohorts, tracks and MYO subprograms cannot be resolved
+    # from the existing department-only profile. Keep as review candidates.
+    if c['status'] != 'verified': return c
+    text = norm(c['title']+' '+c['url'])
+    dept = norm(row['department'])
+    level = norm(row['educationLevel'])
+    reason = ''
+    if level == 'on lisans':
+        reason = 'subprogram_scope_needs_review'
+    elif level == 'lisansustu' and re.search(r'\byl\s+dr\b',dept):
+        reason = 'graduate_track_needs_review'
+    elif any(x in text for x in ('kayitlanan','kayitlilar','kayitli ogrenci','girisli','yili sonrasi','yili oncesi','oncesi kayit','sonrasi kayit','tezsiz','tezli yuksek lisans')) and (
+        level != 'lisansustu' or 'tezsiz' in text or 'yl dr' in dept
+    ):
+        reason = 'cohort_or_track_needs_review'
+    return dict(c,status='review',reason=reason) if reason else c
+
 def scan_host(base,today,scope):
     f=Fetch(); results=[]; errors=[]; seen=set(); queue=[]; host=urlsplit(base).hostname
     def enqueue(u,title='',published=None,depth=0,rank=5):
@@ -161,12 +197,13 @@ def scan_host(base,today,scope):
             link=canonical(u,a['href']); label=a.get_text(' ',strip=True)
             if not link: continue
             if ext(link) in EXT:
-                k=kind(label+' '+unquote(urlsplit(link).path)) or kind(title)
+                k, type_issue=document_kind(title,label,link)
                 if not k: continue
                 # Do not inherit schedule context from an unrelated file on a mixed page.
                 if not kind(label+' '+unquote(urlsplit(link).path)) and not parent_title and not kind(heading): continue
                 c=candidate(link,' '.join(filter(None,[title,label])),published,u,k,today,scope)
                 if c['status']=='reject': continue
+                if type_issue: c.update(status='review',reason=type_issue)
                 if c['status']=='verified':
                     file_host=urlsplit(link).hostname
                     first_path=urlsplit(link).path.strip('/').split('/')[0].lower()
@@ -197,11 +234,9 @@ def scan_host(base,today,scope):
 def pick(candidates,k):
     cs=[c for c in candidates if c['type']==k and c['status']=='verified']
     if not cs: return None,'no_verified_candidate'
-    # Multiple documents on same day may be different classes: don't silently choose.
-    rank=lambda c:(c['publicationDate'],int(any(w in norm(c['title']) for w in ('guncel','revize','guncellendi'))),int(c['reason']=='explicit_year_term'))
-    best=max(map(rank,cs)); top=[c for c in cs if rank(c)==best]
-    if len({c['url'] for c in top})!=1 or (len({c['url'] for c in cs})>1 and any(not c['publicationDate'] for c in cs)): return None,'ambiguous_multiple_documents'
-    return top[0],'verified_candidate'
+    # Until multi-document UI exists, never silently choose different files.
+    if len({c['url'] for c in cs}) > 1: return None,'ambiguous_multiple_documents'
+    return max(cs,key=lambda c:c['publicationDate']),'verified_candidate'
 
 def read_json(p): return json.loads(Path(p).read_text(encoding='utf-8-sig'))
 def write_json(p,data): Path(p).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
@@ -245,7 +280,7 @@ def main():
         # Parent pages can be shared across departments. Preserve their links for review, never automatically assign them.
         dept_token=norm(re.sub(r'\([^)]*\)','',src['department'])); dept_token=re.sub(r'\b(bolumu|anabilim dali|programi)\b','',dept_token).strip()
         parent_hits=[dict(c,status='review',reason='parent_department_match_needs_review') for c in (parent or {}).get('candidates',[]) if dept_token and dept_token in norm(c['title']+' '+c['url'])]
-        candidates=(result or {}).get('candidates',[])+parent_hits
+        candidates=[restrict_program_scope(c,row) for c in (result or {}).get('candidates',[])]+parent_hits
         new=dict(row); new['programAcademicYear']=yr; new['programTerm']=term; new['departmentUrl']=u or ''; new['programSources']={}
         for k,field in FIELDS.items():
             found,why=pick(candidates,k)
@@ -259,6 +294,7 @@ def main():
             if not src['scanIncluded']: why='non_program_mapping'
             elif not result or not result['rootOk']: why='source_unavailable' if not found else why
             elif not found and any(c['type']==k for c in candidates) and why=='no_verified_candidate': why='needs_review'
+            elif not found and why=='no_verified_candidate' and (result['errors'] or result['limitReached']): why='scan_incomplete_no_candidate'
             states[why]+=1
             report.append({**dict(zip(('educationLevel','academicUnit','department'),key(row))),'type':k,'status':why,'oldUrl':row.get(field,''),'newUrl':new[field],'candidates':[c for c in candidates if c['type']==k]})
         if any(new.get(k)!=row.get(k) for k in list(FIELDS.values())+['programAcademicYear','programTerm','programSources']): new['updatedAt']=today.isoformat()
