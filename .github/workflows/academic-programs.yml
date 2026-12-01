@@ -41,6 +41,11 @@ jobs:
             python scripts/scan_programs.py --out scan_output
           fi
           cat scan_output/summary.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Audit candidate document content
+        run: |
+          python scripts/audit_program_documents.py scan_output --out scan_output/document_content_audit.csv --summary-out scan_output/document_content_summary.json
+          printf '\\n### Document content audit (manual review required)\\n\\n' >> "$GITHUB_STEP_SUMMARY"
+          cat scan_output/document_content_summary.json >> "$GITHUB_STEP_SUMMARY"
       - name: Save review artifacts
         if: always()
         uses: actions/upload-artifact@v4
@@ -56,6 +61,7 @@ jobs:
           BASE_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           python -c 'import json,sys; sys.exit(0 if json.load(open("scan_output/summary.json"))["eligibleForReviewPR"] else 1)' || { echo "Review PR skipped: pilot or insufficient scan coverage"; exit 0; }
+          python -c 'import json,sys; a=json.load(open("scan_output/document_content_summary.json")); s=json.load(open("scan_output/summary.json")); sys.exit(0 if a["auditComplete"] and a["auditedDocuments"]==s["verifiedLinks"] and a["auditedDocuments"]>0 else 1)' || { echo "Review PR skipped: incomplete content audit or no candidates"; exit 0; }
           cp scan_output/academic_programs.candidate.json data/academic_programs.json
           if git diff --quiet -- data/academic_programs.json; then echo 'No changes'; exit 0; fi
           branch="automation/academic-programs-${GITHUB_RUN_ID}"
@@ -70,4 +76,4 @@ jobs:
           git add data/academic_programs.json
           git commit -m 'Propose current academic program links'
           git push origin "HEAD:refs/heads/$branch"
-          gh pr create --base "$BASE_BRANCH" --head "$branch" --title 'Review academic program updates' --body "Automated candidate only. Check the current year/term, department, missing or removed links, file contents and review report before merging. Report: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}."
+          gh pr create --base "$BASE_BRANCH" --head "$branch" --title 'Review academic program updates' --body "Automated candidate only; NOT approved for publication. Read document_content_audit.csv and document_content_summary.json in the run artifact. Resolve every review_required row, check department and missing/removed links, and check compatibility with deployed apps before merging. Report: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}."
