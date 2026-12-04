@@ -303,7 +303,7 @@
     "midtermPdf": "https://cdn.munzur.edu.tr/isgabd/media/isg-abd.docx",
     "finalPdf": "",
     "makeupPdf": "",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "programAcademicYear": "2026-2027",
     "programTerm": "guz",
     "departmentUrl": "https://isgabd.munzur.edu.tr/",
@@ -314,6 +314,16 @@
         "publicationDate": "2026-11-16",
         "sourceUrl": "https://isgabd.munzur.edu.tr/duyurular/2026-2027-guz-donemi",
         "url": "https://cdn.munzur.edu.tr/isgabd/media/isg-abd.docx",
+        "status": "verified",
+        "reason": "explicit_year_term",
+        "scope": "department"
+      },
+      "excuse": {
+        "type": "excuse",
+        "title": "2026-2027 Güz Dönemi  Mazeret Sınavı Programı 2026-2027-guz-mazeret-programi.docx",
+        "publicationDate": "2026-12-04",
+        "sourceUrl": "https://isgabd.munzur.edu.tr/duyurular/2026-2027-guz-donemi-mazeret-sinavi-programi",
+        "url": "https://cdn.munzur.edu.tr/isgabd/media/2026-2027-guz-mazeret-programi.docx",
         "status": "verified",
         "reason": "explicit_year_term",
         "scope": "department"
@@ -329,9 +339,19 @@
         "status": "verified",
         "reason": "explicit_year_term",
         "scope": "department"
+      },
+      {
+        "type": "excuse",
+        "title": "2026-2027 Güz Dönemi  Mazeret Sınavı Programı 2026-2027-guz-mazeret-programi.docx",
+        "publicationDate": "2026-12-04",
+        "sourceUrl": "https://isgabd.munzur.edu.tr/duyurular/2026-2027-guz-donemi-mazeret-sinavi-programi",
+        "url": "https://cdn.munzur.edu.tr/isgabd/media/2026-2027-guz-mazeret-programi.docx",
+        "status": "verified",
+        "reason": "explicit_year_term",
+        "scope": "department"
       }
     ],
-    "excusePdf": ""
+    "excusePdf": "https://cdn.munzur.edu.tr/isgabd/media/2026-2027-guz-mazeret-programi.docx"
   },
   {
     "educationLevel": "Lisansüstü",
